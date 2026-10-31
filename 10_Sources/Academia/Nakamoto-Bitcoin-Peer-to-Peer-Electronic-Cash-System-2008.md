@@ -30,6 +30,9 @@ watchlist_channel: arxiv-q-fin-rwa
 topic:
 - topic/blockchain-settlement
 - topic/finance
+wiki_indexed: '2026-10-31T17:11:45Z'
+wiki_hash: 823424863fea9ca10d462378f935b5fc33637c2bb0137c1ad54f98da0081a1c1
+wiki_role: wiki
 ---
 
 # Bitcoin: A Peer-to-Peer Electronic Cash System

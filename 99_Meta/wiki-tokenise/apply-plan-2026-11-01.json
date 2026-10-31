@@ -1,0 +1,437 @@
+{
+  "vault": "/Users/bernie/obsidian/wiki-tokenise",
+  "generated_by": "wiki_tool.py tk-plan",
+  "generated_at": "2026-10-31T17:11:28Z",
+  "scan": "/Users/bernie/obsidian/wiki-tokenise/99_Meta/wiki-tokenise/wiki-scan-2026-11-01.json",
+  "changes": [
+    {
+      "path": "10_Sources/Academia/Eichengreen-NBER-WP25426-Commodity-Fiat-Crypto-2019.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/finance/cbdc"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "6cf04eee0eaf3342223227c9cdac7d1433d93c0a576e3283605d15c67493cf01",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "10_Sources/Academia/Gabor-Vestergaard-Towards-Theory-Shadow-Money-2016.md",
+      "topic": [
+        "topic/finance/market-infrastructure"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "7e04ba89372f2a34c895ea8c25fd95ffac61b04162151274fc2520a86065907a",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "10_Sources/Academia/Gorton-Zhang-Taming-Wildcat-Stablecoins-2023.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/law"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "43aae110c4435380c5804cadadcb1178c002048b7f2bc960b87419bc809701db",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "10_Sources/Academia/Murau-Van-Klooster-Rethinking-Monetary-Sovereignty-2022.md",
+      "topic": [
+        "topic/finance"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "9f857168ebf70f86feec8e0da200a6493a4abba4e702af2657f7f0a5aa859689",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "10_Sources/Academia/Nakamoto-Bitcoin-Peer-to-Peer-Electronic-Cash-System-2008.md",
+      "topic": [
+        "topic/blockchain-settlement",
+        "topic/finance"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "823424863fea9ca10d462378f935b5fc33637c2bb0137c1ad54f98da0081a1c1",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "10_Sources/Academia/arXiv-2604-26091-Operating-Layer-Controls-Onchain-LM-Agents.md",
+      "topic": [
+        "topic/agentic-ai",
+        "topic/blockchain-settlement"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "7255e3c804ad5796b0bab2a498e1959fab4348b43e17843f26f9b8143912268e",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "10_Sources/Academia/arXiv-2605-19337-Agentic-Trading-LLM-Agents-Financial-Markets.md",
+      "topic": [
+        "topic/agentic-ai"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "f72201980810476a33d3647d7eb0f0a096c459e9bc47e3cbbcba1d53f0fe0fdf",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "10_Sources/Academia/arXiv-2608-28529-CBDC-Interbank-Settlement-Sender-Anonymity-ZK.md",
+      "topic": [
+        "topic/finance/cbdc",
+        "topic/blockchain-settlement"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "0cc5a80fea0ca9e69eea44bd22b95067cc49a4b6239a9bd47d47ec87119abe24",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "10_Sources/Academia/arXiv-2609-27727-Sovereign-Grassroots-Currencies-CBDC-Architecture.md",
+      "topic": [
+        "topic/finance/cbdc"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "8e370be4d57a71ea01da1f5c8bbc8c144028b1d8ca3794b6dda44ad437ce2647",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "10_Sources/Academia/arXiv-2610-06856-Agentic-ETF-Agentic-Trading-Asset-Class.md",
+      "topic": [
+        "topic/agentic-ai",
+        "topic/finance/market-infrastructure"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "6a7042c62741083bef31093a42199950d60dfa2283baf59b2ddb830f56c9321f",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "10_Sources/Academia/arXiv-2610-22899-Provable-Authority-Protocol-Agentic-Transactions.md",
+      "topic": [
+        "topic/agentic-ai",
+        "topic/finance"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "9bd723d69259b087ff0323dbe9da7a59471c74350805cfee109c07556b64b7ec",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "10_Sources/Central-Banks/ECB-Blog-2026-Europe-Needs-to-Act-Strengthen-Role-of-Euro.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/tokenisation"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "ce5bf350d859dbcc1dd5aa2fa2b5119525eee2e53afd180607507bda5673aaeb",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "10_Sources/Central-Banks/ECB-Speech-2026-Cipollone-Next-Day-Settlement-Tokenisation.md",
+      "topic": [
+        "topic/finance/market-infrastructure",
+        "topic/blockchain-settlement"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "04ddd67f923b83a836ad54153a07522d5fb21df2613ae59d2837eb477c10ebd7",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "10_Sources/Central-Banks/ECB-Speech-2026-Cipollone-Pontes-Appia-Opportunities-Banks.md",
+      "topic": [
+        "topic/finance/market-infrastructure",
+        "topic/blockchain-settlement"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "7860123be255d2dff3041a4cf8e84b122017a35e5efb74d863011df7e76e92a8",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "10_Sources/Central-Banks/ECB-WP3300-Behavioral-Effects-CBDC-Holding-Limits.md",
+      "topic": [
+        "topic/finance/cbdc"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "df20e5ce3cc453aeec1335858ea54145f2f0b8d91989010ce17a8ee8d638e979",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "10_Sources/Central-Banks/NYFed-LSE-Jackson-Hole-Exploring-Financial-Frontier.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/blockchain-settlement"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "de2dfa75af26480082f54ce959d0c1b9fc795ad286a77255515fe1eb078e9fb9",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "10_Sources/Central-Banks/NYFed-SR1179-Stablecoins-vs-Tokenized-Deposits-Narrow-Banking.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/finance/tokenised-deposits"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "fd19e8427c04f12062fd8652ed80759e9a6b121d5b2d4016f135abef0c599944",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "10_Sources/Central-Banks/NYFed-SR1185-Stablecoin-Disintermediation.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/tokenisation"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "d0760ddd5853c6aebc56d0ea681b80d8e19e70dff59b1934706af20b4d7b6dac",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "10_Sources/Industry-Press/Ledger-Insights-BayernLB-Tokenized-Commercial-Paper-Pontes.md",
+      "topic": [
+        "topic/blockchain-settlement",
+        "topic/finance/market-infrastructure"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "416441f2c1609164592198bcaf1701f5be70dbdbbf656b2c614c9fbdbdaa176d",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "10_Sources/Industry-Press/Ledger-Insights-BoE-Consultation-Tokenized-Collateral-CCPs.md",
+      "topic": [
+        "topic/finance/market-infrastructure",
+        "topic/finance/stablecoins",
+        "topic/tokenisation"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "03c783112b18095056d29d3862e25299ec3cfe2fc4ccb64136335c518c1f11f4",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "10_Sources/Industry-Press/Ledger-Insights-DTCC-Tokenization-Service-Goes-Live.md",
+      "topic": [
+        "topic/finance/market-infrastructure",
+        "topic/blockchain-settlement",
+        "topic/law/securities"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "71a46e97322348ac93cf31d5289343417eeabc979628bb67f314887eacb1c293",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "10_Sources/Industry-Press/Ledger-Insights-ECB-Appia-Tokenized-Deposits-Securities-Workstreams.md",
+      "topic": [
+        "topic/finance/tokenised-deposits",
+        "topic/finance/market-infrastructure",
+        "topic/blockchain-settlement"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "c9863e5921d4460c99d49c5d457c2502468b142655ae7c330d6b6d15e0704cc8",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "10_Sources/Industry-Press/Ledger-Insights-ECB-Digital-Euro-Network-Providers-Nexi-Telefonica.md",
+      "topic": [
+        "topic/finance/cbdc",
+        "topic/finance/market-infrastructure"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "3b20872de50bf0eb05eff5eef8d7ad50907b53b7f2298f70d4039273bbc0584f",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "10_Sources/Industry-Press/Ledger-Insights-ESMA-Unlicensed-Stablecoins-Tether-EU.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/law"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "2898e9fc061352d7f7d09d6886a0632b14907bb2e380de5581f82e9d0ea6a3e9",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "10_Sources/Industry-Press/Ledger-Insights-Goldman-Sachs-EquiLend-1Source-DLT.md",
+      "topic": [
+        "topic/finance/market-infrastructure",
+        "topic/blockchain-settlement"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "e52875d862983ac4e358f2af8d1e3a635e9d73fd146c5dea4647d2c155fdfb04",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "10_Sources/Industry-Press/Ledger-Insights-Mirae-Asset-Tokenized-Structured-Product-Solana.md",
+      "topic": [
+        "topic/finance/market-infrastructure",
+        "topic/tokenisation"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "ada7d59dbd3b0b930a26824ae90614b4e9e92e77e181ee220df355788090b702",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "10_Sources/International-Agencies/BIS-WP291-US-Dollar-Shortage-Global-Banking-Policy-Response.md",
+      "topic": [
+        "topic/finance"
+      ],
+      "subject": [
+        "subject/bis"
+      ],
+      "wiki_role": "wiki",
+      "wiki_hash": "41c86d1a04f229dcf2b88468c6673f1f396c865cc6eaba41321c1a923432c167",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "10_Sources/International-Agencies/UNIDROIT-VCC-WG10-Doc3-Add-Consultation-Feedback-Addendum.md",
+      "topic": [
+        "topic/carbon-credits",
+        "topic/law/property-rights"
+      ],
+      "subject": [
+        "subject/unidroit"
+      ],
+      "wiki_role": "wiki",
+      "wiki_hash": "6f8df7922b04bfe0169df0d971c0cfa698f1a5161fce0c94a122e8aa0c6807f3",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "10_Sources/International-Agencies/UNIDROIT-VCC-WG10-Tenth-Session-News-2026.md",
+      "topic": [
+        "topic/carbon-credits",
+        "topic/law/property-rights"
+      ],
+      "subject": [
+        "subject/unidroit"
+      ],
+      "wiki_role": "wiki",
+      "wiki_hash": "af5ab6414f6c3bd060cee8dbaecf08fdad487a1f032241b0b046f748da1f0a9c",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "10_Sources/Law-Regulation/FDIC-FR-2025-23510-Approval-Requirements-Stablecoin-Subsidiaries.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/law"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "2299dad0cca759def209fd712c8215c02aa057befaedc75821594657934d62e5",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "10_Sources/Law-Regulation/FDIC-Press-Release-2026-GENIUS-Act-Requirements-Standards-Proposal.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/finance/tokenised-deposits"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "485a32a8bc0a8a8a8cb41746e0d9617124abeb8ae60b08196ccab007b7574492",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "10_Sources/Law-Regulation/NCUA-FR-2026-02868-Investments-Licensing-Permitted-Payment-Stablecoin-Issuers.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/law"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "d7eafc78c0f2dd92a1a7e12c3b205460954ea751513ff0e96ba01c7b24beb0b9",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "10_Sources/Law-Regulation/NCUA-FR-2026-09915-GENIUS-Act-Stablecoin-Issuance-Proposal.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/law"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "e0b59ac6cde65c55a0e9b25c0f43751df6eb2ca3835cad1ddf5b15a0402d2ebf",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "30_Concepts/CBDC.md",
+      "topic": [
+        "topic/finance/cbdc",
+        "topic/finance/monetary-hierarchy",
+        "topic/finance/stablecoins"
+      ],
+      "subject": [],
+      "wiki_role": "concept",
+      "wiki_hash": "cb1173db28f29746663374730b50507391e4e5498573f0eb6d0a0b324d100e9c",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "30_Concepts/Eurodollar.md",
+      "topic": [
+        "topic/finance/monetary-hierarchy",
+        "topic/finance/stablecoins"
+      ],
+      "subject": [],
+      "wiki_role": "concept",
+      "wiki_hash": "454523281f6a45d79336aecf2d85205da041315d5fbb010e09f23785dda52169",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "30_Concepts/Hierarchy-of-Money.md",
+      "topic": [
+        "topic/finance/monetary-hierarchy"
+      ],
+      "subject": [],
+      "wiki_role": "concept",
+      "wiki_hash": "7752d12c17b5c414a21b98db0ca0ce83ec58e06e1d0d9451ca3c98dc6b69987b",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "30_Concepts/Programmable-Money.md",
+      "topic": [
+        "topic/finance",
+        "topic/blockchain-settlement",
+        "topic/agentic-ai"
+      ],
+      "subject": [],
+      "wiki_role": "concept",
+      "wiki_hash": "3ed8a725fac8b980efc57ab6039ca39c269d8ce0f040c6a27bef6a90638f8ac6",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    },
+    {
+      "path": "30_Concepts/Seigniorage-vs-Reserve-Carry.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/finance/seigniorage-reserves"
+      ],
+      "subject": [],
+      "wiki_role": "concept",
+      "wiki_hash": "8f8d472e3b1a34d055f6d746e5d4136d5642d85af5f10e5fd7dcc3ce131c72f0",
+      "wiki_indexed": "2026-10-31T17:11:28Z"
+    }
+  ],
+  "held": [
+    {
+      "path": "30_Concepts/Singleness-of-Money.md",
+      "candidate": "topic cap 3 exceeded after merge (existing stablecoins plus 3 mapped); needs note_overrides entry"
+    }
+  ],
+  "off_vocabulary": []
+}

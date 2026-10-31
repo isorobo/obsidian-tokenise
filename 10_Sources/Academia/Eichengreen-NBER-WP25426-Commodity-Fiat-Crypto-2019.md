@@ -32,6 +32,9 @@ watchlist_channel: arxiv-q-fin-rwa
 topic:
 - topic/finance/stablecoins
 - topic/finance/cbdc
+wiki_indexed: '2026-10-31T17:11:45Z'
+wiki_hash: 6cf04eee0eaf3342223227c9cdac7d1433d93c0a576e3283605d15c67493cf01
+wiki_role: wiki
 ---
 
 # From Commodity to Fiat and Now to Crypto: What Does History Tell Us?

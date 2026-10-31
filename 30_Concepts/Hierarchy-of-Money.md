@@ -9,6 +9,11 @@ related_concepts: ["[[Singleness-of-Money]]", "[[CBDC]]", "[[Stablecoin]]", "[[T
 tags: [concept, monetary-hierarchy]
 status: draft
 created: 2026-10-27
+topic:
+- topic/finance/monetary-hierarchy
+wiki_indexed: '2026-10-31T17:11:45Z'
+wiki_hash: 7752d12c17b5c414a21b98db0ca0ce83ec58e06e1d0d9451ca3c98dc6b69987b
+wiki_role: concept
 ---
 
 > **For future Claude.** The hierarchy of money is the idea that forms of money are ranked by how widely they are accepted and what they convert into, with central bank money at the top. As at 27 October 2026 no vault source note records the word "hierarchy" in its verbatim excerpts: [[Gabor-Vestergaard-Towards-Theory-Shadow-Money-2016]] carries it in the vault's own key-claim summary, [[Murau-Van-Klooster-Rethinking-Monetary-Sovereignty-2022]] only in its tag and annotation, and every other source only bears on the idea, so check the "Basis" column before attributing the term to any author. The foundational hierarchy-of-money texts are not in the vault, so the definition below is a working summary marked for verification.

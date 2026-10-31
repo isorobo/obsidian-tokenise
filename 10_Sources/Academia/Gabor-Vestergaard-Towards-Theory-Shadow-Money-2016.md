@@ -32,6 +32,9 @@ tags:
 watchlist_channel: arxiv-q-fin-rwa
 topic:
 - topic/finance/market-infrastructure
+wiki_indexed: '2026-10-31T17:11:45Z'
+wiki_hash: 7e04ba89372f2a34c895ea8c25fd95ffac61b04162151274fc2520a86065907a
+wiki_role: wiki
 ---
 
 # Towards a theory of shadow money

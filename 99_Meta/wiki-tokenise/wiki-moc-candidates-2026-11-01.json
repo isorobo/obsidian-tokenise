@@ -1,0 +1,441 @@
+{
+  "mode": "suggest",
+  "moc_dir": "50_MOCs",
+  "writes": "none (hand-curated MOCs are user-owned)",
+  "considered": 38,
+  "already_linked": 11,
+  "candidates": 49,
+  "groups": {
+    "MOC - Agentic-AI": [
+      {
+        "path": "10_Sources/Academia/arXiv-2604-26091-Operating-Layer-Controls-Onchain-LM-Agents.md",
+        "link": "[[arXiv-2604-26091-Operating-Layer-Controls-Onchain-LM-Agents]]",
+        "topics": [
+          "topic/agentic-ai",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Academia/arXiv-2605-19337-Agentic-Trading-LLM-Agents-Financial-Markets.md",
+        "link": "[[arXiv-2605-19337-Agentic-Trading-LLM-Agents-Financial-Markets]]",
+        "topics": [
+          "topic/agentic-ai"
+        ]
+      },
+      {
+        "path": "10_Sources/Academia/arXiv-2610-06856-Agentic-ETF-Agentic-Trading-Asset-Class.md",
+        "link": "[[arXiv-2610-06856-Agentic-ETF-Agentic-Trading-Asset-Class]]",
+        "topics": [
+          "topic/agentic-ai",
+          "topic/finance/market-infrastructure"
+        ]
+      },
+      {
+        "path": "10_Sources/Academia/arXiv-2610-22899-Provable-Authority-Protocol-Agentic-Transactions.md",
+        "link": "[[arXiv-2610-22899-Provable-Authority-Protocol-Agentic-Transactions]]",
+        "topics": [
+          "topic/agentic-ai",
+          "topic/finance"
+        ]
+      }
+    ],
+    "MOC - Blockchain-Settlement": [
+      {
+        "path": "10_Sources/Academia/arXiv-2604-26091-Operating-Layer-Controls-Onchain-LM-Agents.md",
+        "link": "[[arXiv-2604-26091-Operating-Layer-Controls-Onchain-LM-Agents]]",
+        "topics": [
+          "topic/agentic-ai",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Academia/arXiv-2608-28529-CBDC-Interbank-Settlement-Sender-Anonymity-ZK.md",
+        "link": "[[arXiv-2608-28529-CBDC-Interbank-Settlement-Sender-Anonymity-ZK]]",
+        "topics": [
+          "topic/finance/cbdc",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/ECB-Speech-2026-Cipollone-Next-Day-Settlement-Tokenisation.md",
+        "link": "[[ECB-Speech-2026-Cipollone-Next-Day-Settlement-Tokenisation]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/ECB-Speech-2026-Cipollone-Pontes-Appia-Opportunities-Banks.md",
+        "link": "[[ECB-Speech-2026-Cipollone-Pontes-Appia-Opportunities-Banks]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-BayernLB-Tokenized-Commercial-Paper-Pontes.md",
+        "link": "[[Ledger-Insights-BayernLB-Tokenized-Commercial-Paper-Pontes]]",
+        "topics": [
+          "topic/blockchain-settlement",
+          "topic/finance/market-infrastructure"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-DTCC-Tokenization-Service-Goes-Live.md",
+        "link": "[[Ledger-Insights-DTCC-Tokenization-Service-Goes-Live]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/blockchain-settlement",
+          "topic/law/securities"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-ECB-Appia-Tokenized-Deposits-Securities-Workstreams.md",
+        "link": "[[Ledger-Insights-ECB-Appia-Tokenized-Deposits-Securities-Workstreams]]",
+        "topics": [
+          "topic/finance/tokenised-deposits",
+          "topic/finance/market-infrastructure",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-Goldman-Sachs-EquiLend-1Source-DLT.md",
+        "link": "[[Ledger-Insights-Goldman-Sachs-EquiLend-1Source-DLT]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/NYFed-LSE-Jackson-Hole-Exploring-Financial-Frontier.md",
+        "link": "[[NYFed-LSE-Jackson-Hole-Exploring-Financial-Frontier]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/blockchain-settlement"
+        ]
+      }
+    ],
+    "MOC - CBDC": [
+      {
+        "path": "10_Sources/Academia/arXiv-2608-28529-CBDC-Interbank-Settlement-Sender-Anonymity-ZK.md",
+        "link": "[[arXiv-2608-28529-CBDC-Interbank-Settlement-Sender-Anonymity-ZK]]",
+        "topics": [
+          "topic/finance/cbdc",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Academia/arXiv-2609-27727-Sovereign-Grassroots-Currencies-CBDC-Architecture.md",
+        "link": "[[arXiv-2609-27727-Sovereign-Grassroots-Currencies-CBDC-Architecture]]",
+        "topics": [
+          "topic/finance/cbdc"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/ECB-WP3300-Behavioral-Effects-CBDC-Holding-Limits.md",
+        "link": "[[ECB-WP3300-Behavioral-Effects-CBDC-Holding-Limits]]",
+        "topics": [
+          "topic/finance/cbdc"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-ECB-Digital-Euro-Network-Providers-Nexi-Telefonica.md",
+        "link": "[[Ledger-Insights-ECB-Digital-Euro-Network-Providers-Nexi-Telefonica]]",
+        "topics": [
+          "topic/finance/cbdc",
+          "topic/finance/market-infrastructure"
+        ]
+      }
+    ],
+    "MOC - Carbon-Credits": [
+      {
+        "path": "10_Sources/International-Agencies/UNIDROIT-VCC-WG10-Doc3-Add-Consultation-Feedback-Addendum.md",
+        "link": "[[UNIDROIT-VCC-WG10-Doc3-Add-Consultation-Feedback-Addendum]]",
+        "topics": [
+          "topic/carbon-credits",
+          "topic/law/property-rights"
+        ]
+      },
+      {
+        "path": "10_Sources/International-Agencies/UNIDROIT-VCC-WG10-Tenth-Session-News-2026.md",
+        "link": "[[UNIDROIT-VCC-WG10-Tenth-Session-News-2026]]",
+        "topics": [
+          "topic/carbon-credits",
+          "topic/law/property-rights"
+        ]
+      }
+    ],
+    "MOC - Finance": [
+      {
+        "path": "10_Sources/Academia/arXiv-2610-06856-Agentic-ETF-Agentic-Trading-Asset-Class.md",
+        "link": "[[arXiv-2610-06856-Agentic-ETF-Agentic-Trading-Asset-Class]]",
+        "topics": [
+          "topic/agentic-ai",
+          "topic/finance/market-infrastructure"
+        ]
+      },
+      {
+        "path": "10_Sources/Academia/arXiv-2610-22899-Provable-Authority-Protocol-Agentic-Transactions.md",
+        "link": "[[arXiv-2610-22899-Provable-Authority-Protocol-Agentic-Transactions]]",
+        "topics": [
+          "topic/agentic-ai",
+          "topic/finance"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/ECB-Speech-2026-Cipollone-Next-Day-Settlement-Tokenisation.md",
+        "link": "[[ECB-Speech-2026-Cipollone-Next-Day-Settlement-Tokenisation]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/ECB-Speech-2026-Cipollone-Pontes-Appia-Opportunities-Banks.md",
+        "link": "[[ECB-Speech-2026-Cipollone-Pontes-Appia-Opportunities-Banks]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Law-Regulation/FDIC-Press-Release-2026-GENIUS-Act-Requirements-Standards-Proposal.md",
+        "link": "[[FDIC-Press-Release-2026-GENIUS-Act-Requirements-Standards-Proposal]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/finance/tokenised-deposits"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-BayernLB-Tokenized-Commercial-Paper-Pontes.md",
+        "link": "[[Ledger-Insights-BayernLB-Tokenized-Commercial-Paper-Pontes]]",
+        "topics": [
+          "topic/blockchain-settlement",
+          "topic/finance/market-infrastructure"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-BoE-Consultation-Tokenized-Collateral-CCPs.md",
+        "link": "[[Ledger-Insights-BoE-Consultation-Tokenized-Collateral-CCPs]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/finance/stablecoins",
+          "topic/tokenisation"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-DTCC-Tokenization-Service-Goes-Live.md",
+        "link": "[[Ledger-Insights-DTCC-Tokenization-Service-Goes-Live]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/blockchain-settlement",
+          "topic/law/securities"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-ECB-Appia-Tokenized-Deposits-Securities-Workstreams.md",
+        "link": "[[Ledger-Insights-ECB-Appia-Tokenized-Deposits-Securities-Workstreams]]",
+        "topics": [
+          "topic/finance/tokenised-deposits",
+          "topic/finance/market-infrastructure",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-ECB-Digital-Euro-Network-Providers-Nexi-Telefonica.md",
+        "link": "[[Ledger-Insights-ECB-Digital-Euro-Network-Providers-Nexi-Telefonica]]",
+        "topics": [
+          "topic/finance/cbdc",
+          "topic/finance/market-infrastructure"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-Goldman-Sachs-EquiLend-1Source-DLT.md",
+        "link": "[[Ledger-Insights-Goldman-Sachs-EquiLend-1Source-DLT]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-Mirae-Asset-Tokenized-Structured-Product-Solana.md",
+        "link": "[[Ledger-Insights-Mirae-Asset-Tokenized-Structured-Product-Solana]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/tokenisation"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/NYFed-SR1179-Stablecoins-vs-Tokenized-Deposits-Narrow-Banking.md",
+        "link": "[[NYFed-SR1179-Stablecoins-vs-Tokenized-Deposits-Narrow-Banking]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/finance/tokenised-deposits"
+        ]
+      }
+    ],
+    "MOC - Law": [
+      {
+        "path": "10_Sources/Law-Regulation/FDIC-FR-2025-23510-Approval-Requirements-Stablecoin-Subsidiaries.md",
+        "link": "[[FDIC-FR-2025-23510-Approval-Requirements-Stablecoin-Subsidiaries]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-DTCC-Tokenization-Service-Goes-Live.md",
+        "link": "[[Ledger-Insights-DTCC-Tokenization-Service-Goes-Live]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/blockchain-settlement",
+          "topic/law/securities"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-ESMA-Unlicensed-Stablecoins-Tether-EU.md",
+        "link": "[[Ledger-Insights-ESMA-Unlicensed-Stablecoins-Tether-EU]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law"
+        ]
+      },
+      {
+        "path": "10_Sources/Law-Regulation/NCUA-FR-2026-02868-Investments-Licensing-Permitted-Payment-Stablecoin-Issuers.md",
+        "link": "[[NCUA-FR-2026-02868-Investments-Licensing-Permitted-Payment-Stablecoin-Issuers]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law"
+        ]
+      },
+      {
+        "path": "10_Sources/Law-Regulation/NCUA-FR-2026-09915-GENIUS-Act-Stablecoin-Issuance-Proposal.md",
+        "link": "[[NCUA-FR-2026-09915-GENIUS-Act-Stablecoin-Issuance-Proposal]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law"
+        ]
+      }
+    ],
+    "MOC - Property-Rights": [
+      {
+        "path": "10_Sources/International-Agencies/UNIDROIT-VCC-WG10-Doc3-Add-Consultation-Feedback-Addendum.md",
+        "link": "[[UNIDROIT-VCC-WG10-Doc3-Add-Consultation-Feedback-Addendum]]",
+        "topics": [
+          "topic/carbon-credits",
+          "topic/law/property-rights"
+        ]
+      },
+      {
+        "path": "10_Sources/International-Agencies/UNIDROIT-VCC-WG10-Tenth-Session-News-2026.md",
+        "link": "[[UNIDROIT-VCC-WG10-Tenth-Session-News-2026]]",
+        "topics": [
+          "topic/carbon-credits",
+          "topic/law/property-rights"
+        ]
+      }
+    ],
+    "MOC - Stablecoins": [
+      {
+        "path": "10_Sources/Central-Banks/ECB-Blog-2026-Europe-Needs-to-Act-Strengthen-Role-of-Euro.md",
+        "link": "[[ECB-Blog-2026-Europe-Needs-to-Act-Strengthen-Role-of-Euro]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/tokenisation"
+        ]
+      },
+      {
+        "path": "10_Sources/Law-Regulation/FDIC-FR-2025-23510-Approval-Requirements-Stablecoin-Subsidiaries.md",
+        "link": "[[FDIC-FR-2025-23510-Approval-Requirements-Stablecoin-Subsidiaries]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law"
+        ]
+      },
+      {
+        "path": "10_Sources/Law-Regulation/FDIC-Press-Release-2026-GENIUS-Act-Requirements-Standards-Proposal.md",
+        "link": "[[FDIC-Press-Release-2026-GENIUS-Act-Requirements-Standards-Proposal]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/finance/tokenised-deposits"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-BoE-Consultation-Tokenized-Collateral-CCPs.md",
+        "link": "[[Ledger-Insights-BoE-Consultation-Tokenized-Collateral-CCPs]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/finance/stablecoins",
+          "topic/tokenisation"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-ESMA-Unlicensed-Stablecoins-Tether-EU.md",
+        "link": "[[Ledger-Insights-ESMA-Unlicensed-Stablecoins-Tether-EU]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law"
+        ]
+      },
+      {
+        "path": "10_Sources/Law-Regulation/NCUA-FR-2026-02868-Investments-Licensing-Permitted-Payment-Stablecoin-Issuers.md",
+        "link": "[[NCUA-FR-2026-02868-Investments-Licensing-Permitted-Payment-Stablecoin-Issuers]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law"
+        ]
+      },
+      {
+        "path": "10_Sources/Law-Regulation/NCUA-FR-2026-09915-GENIUS-Act-Stablecoin-Issuance-Proposal.md",
+        "link": "[[NCUA-FR-2026-09915-GENIUS-Act-Stablecoin-Issuance-Proposal]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/NYFed-LSE-Jackson-Hole-Exploring-Financial-Frontier.md",
+        "link": "[[NYFed-LSE-Jackson-Hole-Exploring-Financial-Frontier]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/NYFed-SR1179-Stablecoins-vs-Tokenized-Deposits-Narrow-Banking.md",
+        "link": "[[NYFed-SR1179-Stablecoins-vs-Tokenized-Deposits-Narrow-Banking]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/finance/tokenised-deposits"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/NYFed-SR1185-Stablecoin-Disintermediation.md",
+        "link": "[[NYFed-SR1185-Stablecoin-Disintermediation]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/tokenisation"
+        ]
+      }
+    ]
+  },
+  "unmapped": [],
+  "map": {
+    "configured": {
+      "topic/finance": "MOC - Finance",
+      "topic/finance/stablecoins": "MOC - Stablecoins",
+      "topic/finance/cbdc": "MOC - CBDC",
+      "topic/finance/monetary-hierarchy": "MOC - Monetary-Hierarchy",
+      "topic/finance/seigniorage-reserves": "MOC - Seigniorage-and-Reserves",
+      "topic/law": "MOC - Law",
+      "topic/law/property-rights": "MOC - Property-Rights",
+      "topic/law/digital-assets": "MOC - Private-Law-Convergence",
+      "topic/blockchain-settlement": "MOC - Blockchain-Settlement",
+      "topic/agentic-ai": "MOC - Agentic-AI",
+      "topic/carbon-credits": "MOC - Carbon-Credits",
+      "topic/real-estate": "MOC - Real-Estate"
+    },
+    "derived_from_moc_frontmatter": {},
+    "ambiguous": []
+  }
+}

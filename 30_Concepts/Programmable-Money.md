@@ -20,8 +20,10 @@ tags:
 - concept
 topic:
 - topic/finance
-wiki_indexed: '2026-08-17T00:00:00Z'
-wiki_hash: f094534dce2abc8ed4b7af82f36a47a6c6b79f8852da8a3cd7d8b66800d9fddd
+- topic/blockchain-settlement
+- topic/agentic-ai
+wiki_indexed: '2026-10-31T17:11:45Z'
+wiki_hash: 3ed8a725fac8b980efc57ab6039ca39c269d8ce0f040c6a27bef6a90638f8ac6
 wiki_role: concept
 ---
 

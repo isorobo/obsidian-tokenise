@@ -30,6 +30,9 @@ tags:
 watchlist_channel: arxiv-q-fin-rwa
 topic:
 - topic/finance
+wiki_indexed: '2026-10-31T17:11:45Z'
+wiki_hash: 9f857168ebf70f86feec8e0da200a6493a4abba4e702af2657f7f0a5aa859689
+wiki_role: wiki
 ---
 
 # Rethinking Monetary Sovereignty: The Global Credit Money System and the State

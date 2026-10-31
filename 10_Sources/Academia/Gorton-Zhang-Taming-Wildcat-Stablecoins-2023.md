@@ -36,6 +36,9 @@ watchlist_channel: arxiv-q-fin-rwa
 topic:
 - topic/finance/stablecoins
 - topic/law
+wiki_indexed: '2026-10-31T17:11:45Z'
+wiki_hash: 43aae110c4435380c5804cadadcb1178c002048b7f2bc960b87419bc809701db
+wiki_role: wiki
 ---
 
 # Taming Wildcat Stablecoins

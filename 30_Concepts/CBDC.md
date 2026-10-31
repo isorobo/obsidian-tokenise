@@ -9,6 +9,13 @@ related_concepts: ["[[Stablecoin]]", "[[Tokenised-Deposit]]", "[[Singleness-of-M
 tags: [concept, cbdc]
 status: draft
 created: 2026-10-27
+topic:
+- topic/finance/cbdc
+- topic/finance/monetary-hierarchy
+- topic/finance/stablecoins
+wiki_indexed: '2026-10-31T17:11:45Z'
+wiki_hash: cb1173db28f29746663374730b50507391e4e5498573f0eb6d0a0b324d100e9c
+wiki_role: concept
 ---
 
 > **For future Claude.** This note pulls together the vault's CBDC sources (IMF FinTech Notes 2025, BIS Working Paper 1280, ECB blogs and remarks, HKMA releases, the US Anti-CBDC bill note, and reports on Project Agorá and Project Pontes) into one concept entry. It separates retail from wholesale CBDC, records each stated purpose and risk against the source that states it, and uses tables where sources differ. Every claim links to a vault source note; points not confirmed in the vault are marked [V#] and listed under Verification.

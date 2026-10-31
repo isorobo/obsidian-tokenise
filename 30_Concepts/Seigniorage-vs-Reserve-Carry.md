@@ -16,6 +16,12 @@ related_concepts:
 tags: [concept, stablecoins, reserves]
 status: draft
 created: 2026-10-27
+topic:
+- topic/finance/stablecoins
+- topic/finance/seigniorage-reserves
+wiki_indexed: '2026-10-31T17:11:45Z'
+wiki_hash: 8f8d472e3b1a34d055f6d746e5d4136d5642d85af5f10e5fd7dcc3ce131c72f0
+wiki_role: concept
 ---
 
 > **For future Claude.** This note separates two kinds of issuer income that commentary often runs together: seigniorage (income from issuing money that pays no interest) and reserve carry (the return a stablecoin issuer earns on the assets backing its coins). As of 27 October 2026 no source note in the vault uses the word "seigniorage"; the word appears only in vault metadata, so the standard meaning is stated here as framing and flagged for verification. Use the vault evidence below for reserve composition, yield rules and scale, and the Verification table for what still needs a primary source.

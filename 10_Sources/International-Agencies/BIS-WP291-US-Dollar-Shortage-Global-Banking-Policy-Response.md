@@ -32,6 +32,11 @@ tags:
 watchlist_channel: bis-working-papers
 topic:
 - topic/finance
+subject:
+- subject/bis
+wiki_indexed: '2026-10-31T17:11:45Z'
+wiki_hash: 41c86d1a04f229dcf2b88468c6673f1f396c865cc6eaba41321c1a923432c167
+wiki_role: wiki
 ---
 
 # The US dollar shortage in global banking and the international policy response

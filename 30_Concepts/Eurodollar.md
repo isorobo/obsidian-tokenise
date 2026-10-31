@@ -9,6 +9,12 @@ related_concepts: ["[[Stablecoin]]", "[[Payment-Stablecoin]]", "[[Singleness-of-
 tags: [concept, dollar-system, offshore-dollar]
 status: draft
 created: 2026-10-27
+topic:
+- topic/finance/monetary-hierarchy
+- topic/finance/stablecoins
+wiki_indexed: '2026-10-31T17:11:45Z'
+wiki_hash: 454523281f6a45d79336aecf2d85205da041315d5fbb010e09f23785dda52169
+wiki_role: concept
 ---
 
 > **For future Claude.** This note gathers what the vault's sources say about US dollar money held and created outside the United States: the 2008 dollar shortage in global banking, central bank swap lines, offshore credit money in monetary sovereignty theory, dollarisation in emerging markets, cross-border payment rails, and dollar stablecoin demand. As of 27 October 2026 no source note in the vault uses the word "Eurodollar" in its source text; the word appears only in vault metadata and annotations, so the definition below is general-knowledge framing marked [V1]. The only source on dollar funding and swap lines, [[BIS-WP291-US-Dollar-Shortage-Global-Banking-Policy-Response]], rests on the abstract only.

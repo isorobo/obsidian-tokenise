@@ -164,6 +164,6 @@ Out-of-loop pickups of named URLs use `/wiki-tokenise backfill <channel> <url...
 
 `README.md` and this file go stale because the vault changes weekly. Both carry `last_verified` in their frontmatter.
 
-1. **Quarterly (next: 27 January 2027, then every three months):** check the folder map, the Do Not Touch list, the Key Files paths and the launchd label against what exists on disk, then update `last_verified` and `next_verification_due` here and `last_verified` in `README.md`.
+1. **Quarterly (next: 27 January 2027, then every three months):** check the folder map, the Do Not Touch list, the Key Files paths and the launchd label against what exists on disk, then update `last_verified` and `next_verification_due` here and `last_verified` in `README.md`. `START_HERE.html` (the public landing page) has no frontmatter; check its vault map and weekly-refresh paragraph in the same pass and update the date in its footer.
 2. **Automatic reminder:** the weekly digest stage in the owner's private vault reads `last_verified` from this file and raises a flag when it is more than 90 days old.
 3. Keep numbers out of both files; point to `index.md` and `watchlist.md` instead.

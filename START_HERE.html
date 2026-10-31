@@ -91,29 +91,37 @@
 
 <table>
   <tbody>
-    <tr><td><code>10_Sources/</code></td><td>Categorised source notes + the master <code>SOURCE-REGISTER.md</code>.</td></tr>
-    <tr><td><code>20_People/</code></td><td>People <em>and</em> institutions, discriminated by frontmatter <code>kind</code>.</td></tr>
-    <tr><td><code>30_Concepts/</code></td><td>Atomic vocabulary.</td></tr>
-    <tr><td><code>40_Domains/</code></td><td>Finance · Law · Examples (Carbon, Real Estate, Property Rights) · Sub-Topic (Stablecoins, Agentic AI, Blockchain Settlement).</td></tr>
-    <tr><td><code>50_MOCs/</code></td><td>Twelve Maps of Content. Three are cross-cutting.</td></tr>
-    <tr><td><code>60_Drafts/</code></td><td>Long-form writing.</td></tr>
-    <tr><td><code>99_Meta/</code></td><td>Schema, design plan, NotebookLM bridge, orchestrator scaffold.</td></tr>
+    <tr><td><code>10_Sources/</code></td><td>Categorised source notes, one per source. <code>SOURCE-REGISTER.md</code> is the frozen master bibliography and does not list newer notes.</td></tr>
+    <tr><td><code>30_Areas/</code></td><td>Synthesis notes across several sources.</td></tr>
+    <tr><td><code>30_Concepts/</code></td><td>Atomic vocabulary, one note per term. Some are still stubs.</td></tr>
+    <tr><td><code>50_MOCs/</code></td><td>Maps of Content. Start at <code>MOC - Root.md</code>.</td></tr>
+    <tr><td><code>60_Drafts/</code></td><td>Long-form writing. Drafts marked unverified are not to be cited.</td></tr>
+    <tr><td><code>80_Attachments/</code></td><td>Raw PDFs by source channel, and fonts.</td></tr>
+    <tr><td><code>90_Templates/</code></td><td>Note templates, including the controlled topic vocabulary.</td></tr>
+    <tr><td><code>99_Meta/</code></td><td>Schema, design notes, forecast data, and the weekly pipeline's watchlist, state and reports.</td></tr>
     <tr><td><code>.workspace/</code></td><td>The browser artefacts.</td></tr>
   </tbody>
 </table>
 
+<p>
+  <code>README.md</code> holds the fuller folder table and the licences. Folders named in earlier
+  versions of this page (<code>20_People/</code>, <code>40_Domains/</code>, <code>00_Inbox/</code>,
+  <code>70_Research/</code>) no longer exist.
+</p>
+
 <h2>Weekly refresh</h2>
 <p>
-  The <code>/wiki-tokenise weekly-refresh</code> command runs the watchlist monitor across 12 source
-  channels, syncs new sources into NotebookLM, then refreshes MOCs. Pilot channel: BIS Working Papers.
-  Scheduling guidance is in <code>99_Meta/VAULT-DESIGN.md</code> §5.4.
+  Sources are collected weekly by a scheduled job on the owner's Mac, which runs one monitor per
+  channel in <code>99_Meta/wiki-tokenise/watchlist.md</code>, tags the new notes, and commits locally.
+  The channel list changes, so the watchlist is authoritative; live counts are in
+  <code>99_Meta/wiki-tokenise/index.md</code>. The NotebookLM sync was retired on 9 August 2026.
 </p>
 
 <hr>
 
 <footer>
   Read-only. No writes. No Claude API calls. Local server only.
-  · Built 2026-05-24 on the wiki-ai-thinkers architecture.
+  · Built 2026-05-24 on the wiki-ai-thinkers architecture. Last verified 2026-10-31.
 </footer>
 
 </main>

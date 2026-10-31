@@ -77,5 +77,5 @@ Reading note: a direct PDF fetch returned compressed binary only. The text was r
 ## Related
 
 - [[10_Sources/Academia/Gorton-Zhang-Taming-Wildcat-Stablecoins-2023]] - stablecoins as private money on blockchain rails.
-- [[10_Sources/Think-Tanks/Eichengreen-NBER-WP25426-Commodity-Fiat-Crypto-2019]] - history-of-money view of crypto-assets.
+- [[Eichengreen-NBER-WP25426-Commodity-Fiat-Crypto-2019]] - history-of-money view of crypto-assets.
 - [[10_Sources/Academia/Murau-Van-Klooster-Rethinking-Monetary-Sovereignty-2022]] - state governance of private money.

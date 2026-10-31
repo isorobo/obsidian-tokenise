@@ -72,5 +72,5 @@ Reading note: only the NBER abstract page was readable. The full paper text was 
 ## Related
 
 - [[10_Sources/Academia/Gorton-Zhang-Taming-Wildcat-Stablecoins-2023]] - stablecoins as circulating private money.
-- [[10_Sources/Think-Tanks/Gabor-Vestergaard-Towards-Theory-Shadow-Money-2016]] - hierarchy of money and convertibility at par.
+- [[Gabor-Vestergaard-Towards-Theory-Shadow-Money-2016]] - hierarchy of money and convertibility at par.
 - [[10_Sources/International-Agencies/BIS-WP1301-Competing-Digital-Monies]] - competing private and public digital monies.

@@ -81,4 +81,4 @@ Reading note: a direct PDF fetch returned compressed binary only. The text was r
 
 - [[10_Sources/International-Agencies/BIS-WP1355-Making-Stablecoins-Stable-Regulation]] - BIS paper on stablecoin regulation.
 - [[10_Sources/International-Agencies/BIS-WP1382-Are-Stablecoins-Bank-Deposits-Substitutes]] - BIS paper on stablecoins and bank deposits.
-- [[10_Sources/Think-Tanks/Gabor-Vestergaard-Towards-Theory-Shadow-Money-2016]] - theory of private money convertibility at par.
+- [[Gabor-Vestergaard-Towards-Theory-Shadow-Money-2016]] - theory of private money convertibility at par.

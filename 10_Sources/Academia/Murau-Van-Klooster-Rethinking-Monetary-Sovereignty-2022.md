@@ -75,6 +75,6 @@ Reading note: a direct PDF fetch returned compressed binary only. The body text 
 
 ## Related
 
-- [[10_Sources/Think-Tanks/Gabor-Vestergaard-Towards-Theory-Shadow-Money-2016]] - shadow money as the private segment that sovereignty must govern.
+- [[Gabor-Vestergaard-Towards-Theory-Shadow-Money-2016]] - shadow money as the private segment that sovereignty must govern.
 - [[10_Sources/International-Agencies/BIS-WP1370-Dollarisation-Monetary-Control-Stablecoins]] - dollarisation and monetary control under stablecoins.
 - [[10_Sources/Academia/stablecoins-hybrid-monetary-ecosystems-2025]] - hybrid monetary ecosystems with stablecoins.

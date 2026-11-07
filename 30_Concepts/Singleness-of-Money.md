@@ -18,8 +18,10 @@ tags:
 - concept
 topic:
 - topic/finance/stablecoins
-wiki_indexed: '2026-08-17T00:00:00Z'
-wiki_hash: b0b607fdc64cb7712b29c6e3201b23228120e19d856fbeb57d8784737408a428
+- topic/finance/monetary-hierarchy
+- topic/finance/cbdc
+wiki_indexed: '2026-11-07T17:11:41Z'
+wiki_hash: 4a3fbdc4d937227b21929b226652da6ab1b072d5ac550da7d66cb9745665f254
 wiki_role: concept
 ---
 

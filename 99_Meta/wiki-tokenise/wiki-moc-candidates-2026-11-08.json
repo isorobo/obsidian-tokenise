@@ -1,0 +1,429 @@
+{
+  "mode": "suggest",
+  "moc_dir": "50_MOCs",
+  "writes": "none (hand-curated MOCs are user-owned)",
+  "considered": 25,
+  "already_linked": 1,
+  "candidates": 47,
+  "groups": {
+    "MOC - Agentic-AI": [
+      {
+        "path": "10_Sources/Academia/arXiv-2609-02208-Agentic-Settlement-Protocol-Stablecoin-Rails.md",
+        "link": "[[arXiv-2609-02208-Agentic-Settlement-Protocol-Stablecoin-Rails]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/agentic-ai",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Academia/arXiv-2609-05663-What-LLM-Trading-Agents-Do-in-Production.md",
+        "link": "[[arXiv-2609-05663-What-LLM-Trading-Agents-Do-in-Production]]",
+        "topics": [
+          "topic/agentic-ai",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Academia/arXiv-2611-01799-Learning-AI-Agents-Market-Makers-Stress-Automated-Markets.md",
+        "link": "[[arXiv-2611-01799-Learning-AI-Agents-Market-Makers-Stress-Automated-Markets]]",
+        "topics": [
+          "topic/agentic-ai",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/HKMA-Hong-Kong-FinTech-Week-2026-Tokenisation-Agentic-Finance.md",
+        "link": "[[HKMA-Hong-Kong-FinTech-Week-2026-Tokenisation-Agentic-Finance]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/finance/stablecoins",
+          "topic/agentic-ai"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/MAS-Future-of-Finance-Institute-Commences-Operations-2026.md",
+        "link": "[[MAS-Future-of-Finance-Institute-Commences-Operations-2026]]",
+        "topics": [
+          "topic/agentic-ai",
+          "topic/finance"
+        ]
+      }
+    ],
+    "MOC - Blockchain-Settlement": [
+      {
+        "path": "10_Sources/Academia/arXiv-2609-02208-Agentic-Settlement-Protocol-Stablecoin-Rails.md",
+        "link": "[[arXiv-2609-02208-Agentic-Settlement-Protocol-Stablecoin-Rails]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/agentic-ai",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Academia/arXiv-2609-05663-What-LLM-Trading-Agents-Do-in-Production.md",
+        "link": "[[arXiv-2609-05663-What-LLM-Trading-Agents-Do-in-Production]]",
+        "topics": [
+          "topic/agentic-ai",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Academia/arXiv-2611-01799-Learning-AI-Agents-Market-Makers-Stress-Automated-Markets.md",
+        "link": "[[arXiv-2611-01799-Learning-AI-Agents-Market-Makers-Stress-Automated-Markets]]",
+        "topics": [
+          "topic/agentic-ai",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/HKMA-Project-Ensemble-24x7-Tokenised-CeBM-Settlement-2026.md",
+        "link": "[[HKMA-Project-Ensemble-24x7-Tokenised-CeBM-Settlement-2026]]",
+        "topics": [
+          "topic/finance/tokenised-deposits",
+          "topic/blockchain-settlement",
+          "topic/finance/market-infrastructure"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-Eurex-ESM-Digital-Bond-Repo-Margin-Collateral.md",
+        "link": "[[Ledger-Insights-Eurex-ESM-Digital-Bond-Repo-Margin-Collateral]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-HK-EnsembleTX-24x7-Tokenized-Central-Bank-Money.md",
+        "link": "[[Ledger-Insights-HK-EnsembleTX-24x7-Tokenized-Central-Bank-Money]]",
+        "topics": [
+          "topic/finance/tokenised-deposits",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-LSEG-Digital-Securities-Depository-UK-Sandbox.md",
+        "link": "[[Ledger-Insights-LSEG-Digital-Securities-Depository-UK-Sandbox]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/NYFed-LSE-Future-Payment-Infrastructure-Permissionless.md",
+        "link": "[[NYFed-LSE-Future-Payment-Infrastructure-Permissionless]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/finance/market-infrastructure",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/NYFed-LSE-Synthetic-Stablecoins-Financial-Stability.md",
+        "link": "[[NYFed-LSE-Synthetic-Stablecoins-Financial-Stability]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/NYFed-SR1205-Higher-Stakes-Weaken-Security.md",
+        "link": "[[NYFed-SR1205-Higher-Stakes-Weaken-Security]]",
+        "topics": [
+          "topic/blockchain-settlement"
+        ]
+      }
+    ],
+    "MOC - CBDC": [
+      {
+        "path": "10_Sources/Academia/arXiv-2605-15934-Privacy-is-Fungibility-Endogenous-Tokens-Not-Money.md",
+        "link": "[[arXiv-2605-15934-Privacy-is-Fungibility-Endogenous-Tokens-Not-Money]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/finance/cbdc"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/ECB-Speech-2026-Cipollone-Shaping-Future-of-Money.md",
+        "link": "[[ECB-Speech-2026-Cipollone-Shaping-Future-of-Money]]",
+        "topics": [
+          "topic/finance/cbdc",
+          "topic/finance/stablecoins",
+          "topic/finance/market-infrastructure"
+        ]
+      }
+    ],
+    "MOC - Finance": [
+      {
+        "path": "10_Sources/Academia/arXiv-2507-14808-Decoding-RWA-Tokenized-US-Treasuries.md",
+        "link": "[[arXiv-2507-14808-Decoding-RWA-Tokenized-US-Treasuries]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/tokenisation"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/ECB-Speech-2026-Cipollone-Shaping-Future-of-Money.md",
+        "link": "[[ECB-Speech-2026-Cipollone-Shaping-Future-of-Money]]",
+        "topics": [
+          "topic/finance/cbdc",
+          "topic/finance/stablecoins",
+          "topic/finance/market-infrastructure"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/HKMA-Hong-Kong-FinTech-Week-2026-Tokenisation-Agentic-Finance.md",
+        "link": "[[HKMA-Hong-Kong-FinTech-Week-2026-Tokenisation-Agentic-Finance]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/finance/stablecoins",
+          "topic/agentic-ai"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/HKMA-Project-Ensemble-24x7-Tokenised-CeBM-Settlement-2026.md",
+        "link": "[[HKMA-Project-Ensemble-24x7-Tokenised-CeBM-Settlement-2026]]",
+        "topics": [
+          "topic/finance/tokenised-deposits",
+          "topic/blockchain-settlement",
+          "topic/finance/market-infrastructure"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-Eurex-ESM-Digital-Bond-Repo-Margin-Collateral.md",
+        "link": "[[Ledger-Insights-Eurex-ESM-Digital-Bond-Repo-Margin-Collateral]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-GSIBs-Set-Up-GL1-Non-Profit-Tokenization-Standards.md",
+        "link": "[[Ledger-Insights-GSIBs-Set-Up-GL1-Non-Profit-Tokenization-Standards]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/tokenisation"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-HK-EnsembleTX-24x7-Tokenized-Central-Bank-Money.md",
+        "link": "[[Ledger-Insights-HK-EnsembleTX-24x7-Tokenized-Central-Bank-Money]]",
+        "topics": [
+          "topic/finance/tokenised-deposits",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-LSEG-Digital-Securities-Depository-UK-Sandbox.md",
+        "link": "[[Ledger-Insights-LSEG-Digital-Securities-Depository-UK-Sandbox]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-NYSE-Tokenized-Securities-Venue-Transfer-Agents.md",
+        "link": "[[Ledger-Insights-NYSE-Tokenized-Securities-Venue-Transfer-Agents]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/law/securities"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/MAS-Future-of-Finance-Institute-Commences-Operations-2026.md",
+        "link": "[[MAS-Future-of-Finance-Institute-Commences-Operations-2026]]",
+        "topics": [
+          "topic/agentic-ai",
+          "topic/finance"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/NYFed-LSE-Future-Payment-Infrastructure-Permissionless.md",
+        "link": "[[NYFed-LSE-Future-Payment-Infrastructure-Permissionless]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/finance/market-infrastructure",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/NYFed-LSE-Historical-Perspective-Stablecoins.md",
+        "link": "[[NYFed-LSE-Historical-Perspective-Stablecoins]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/finance"
+        ]
+      }
+    ],
+    "MOC - Law": [
+      {
+        "path": "10_Sources/Law-Regulation/FinCEN-OFAC-FR-2026-06963-PPSI-AML-Sanctions-Proposed-Rule.md",
+        "link": "[[FinCEN-OFAC-FR-2026-06963-PPSI-AML-Sanctions-Proposed-Rule]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-NYSE-Tokenized-Securities-Venue-Transfer-Agents.md",
+        "link": "[[Ledger-Insights-NYSE-Tokenized-Securities-Venue-Transfer-Agents]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/law/securities"
+        ]
+      },
+      {
+        "path": "10_Sources/Law-Regulation/OCC-Bulletin-2026-3-GENIUS-Act-Regulations-Proposed-Rule.md",
+        "link": "[[OCC-Bulletin-2026-3-GENIUS-Act-Regulations-Proposed-Rule]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law"
+        ]
+      },
+      {
+        "path": "10_Sources/Law-Regulation/OCC-FR-2026-12692-PPSI-AML-Sanctions-Risk-Management-Proposal.md",
+        "link": "[[OCC-FR-2026-12692-PPSI-AML-Sanctions-Risk-Management-Proposal]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law"
+        ]
+      },
+      {
+        "path": "10_Sources/Law-Regulation/Treasury-FR-2026-06489-State-Regime-Substantial-Similarity-Principles.md",
+        "link": "[[Treasury-FR-2026-06489-State-Regime-Substantial-Similarity-Principles]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law"
+        ]
+      }
+    ],
+    "MOC - Stablecoins": [
+      {
+        "path": "10_Sources/Academia/arXiv-2605-15934-Privacy-is-Fungibility-Endogenous-Tokens-Not-Money.md",
+        "link": "[[arXiv-2605-15934-Privacy-is-Fungibility-Endogenous-Tokens-Not-Money]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/finance/cbdc"
+        ]
+      },
+      {
+        "path": "10_Sources/Academia/arXiv-2606-07442-Tracing-Stablecoin-Contagion-USDC-Depeg-SVB.md",
+        "link": "[[arXiv-2606-07442-Tracing-Stablecoin-Contagion-USDC-Depeg-SVB]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/tokenisation"
+        ]
+      },
+      {
+        "path": "10_Sources/Academia/arXiv-2609-02208-Agentic-Settlement-Protocol-Stablecoin-Rails.md",
+        "link": "[[arXiv-2609-02208-Agentic-Settlement-Protocol-Stablecoin-Rails]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/agentic-ai",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/ECB-Speech-2026-Cipollone-Shaping-Future-of-Money.md",
+        "link": "[[ECB-Speech-2026-Cipollone-Shaping-Future-of-Money]]",
+        "topics": [
+          "topic/finance/cbdc",
+          "topic/finance/stablecoins",
+          "topic/finance/market-infrastructure"
+        ]
+      },
+      {
+        "path": "10_Sources/Law-Regulation/FinCEN-OFAC-FR-2026-06963-PPSI-AML-Sanctions-Proposed-Rule.md",
+        "link": "[[FinCEN-OFAC-FR-2026-06963-PPSI-AML-Sanctions-Proposed-Rule]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/HKMA-Hong-Kong-FinTech-Week-2026-Tokenisation-Agentic-Finance.md",
+        "link": "[[HKMA-Hong-Kong-FinTech-Week-2026-Tokenisation-Agentic-Finance]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/finance/stablecoins",
+          "topic/agentic-ai"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/NYFed-LSE-Future-Payment-Infrastructure-Permissionless.md",
+        "link": "[[NYFed-LSE-Future-Payment-Infrastructure-Permissionless]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/finance/market-infrastructure",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/NYFed-LSE-Historical-Perspective-Stablecoins.md",
+        "link": "[[NYFed-LSE-Historical-Perspective-Stablecoins]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/finance"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/NYFed-LSE-Synthetic-Stablecoins-Financial-Stability.md",
+        "link": "[[NYFed-LSE-Synthetic-Stablecoins-Financial-Stability]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Law-Regulation/OCC-Bulletin-2026-3-GENIUS-Act-Regulations-Proposed-Rule.md",
+        "link": "[[OCC-Bulletin-2026-3-GENIUS-Act-Regulations-Proposed-Rule]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law"
+        ]
+      },
+      {
+        "path": "10_Sources/Law-Regulation/OCC-FR-2026-12692-PPSI-AML-Sanctions-Risk-Management-Proposal.md",
+        "link": "[[OCC-FR-2026-12692-PPSI-AML-Sanctions-Risk-Management-Proposal]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law"
+        ]
+      },
+      {
+        "path": "30_Areas/Synthesis — Stablecoin Sources 2026.md",
+        "link": "[[Synthesis — Stablecoin Sources 2026]]",
+        "topics": [
+          "topic/finance/stablecoins"
+        ]
+      },
+      {
+        "path": "10_Sources/Law-Regulation/Treasury-FR-2026-06489-State-Regime-Substantial-Similarity-Principles.md",
+        "link": "[[Treasury-FR-2026-06489-State-Regime-Substantial-Similarity-Principles]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law"
+        ]
+      }
+    ]
+  },
+  "unmapped": [],
+  "map": {
+    "configured": {
+      "topic/finance": "MOC - Finance",
+      "topic/finance/stablecoins": "MOC - Stablecoins",
+      "topic/finance/cbdc": "MOC - CBDC",
+      "topic/finance/monetary-hierarchy": "MOC - Monetary-Hierarchy",
+      "topic/finance/seigniorage-reserves": "MOC - Seigniorage-and-Reserves",
+      "topic/law": "MOC - Law",
+      "topic/law/property-rights": "MOC - Property-Rights",
+      "topic/law/digital-assets": "MOC - Private-Law-Convergence",
+      "topic/blockchain-settlement": "MOC - Blockchain-Settlement",
+      "topic/agentic-ai": "MOC - Agentic-AI",
+      "topic/carbon-credits": "MOC - Carbon-Credits",
+      "topic/real-estate": "MOC - Real-Estate"
+    },
+    "derived_from_moc_frontmatter": {},
+    "ambiguous": []
+  }
+}

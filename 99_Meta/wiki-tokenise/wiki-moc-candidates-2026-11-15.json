@@ -1,0 +1,391 @@
+{
+  "mode": "suggest",
+  "moc_dir": "50_MOCs",
+  "writes": "none (hand-curated MOCs are user-owned)",
+  "considered": 28,
+  "already_linked": 0,
+  "candidates": 44,
+  "groups": {
+    "MOC - Agentic-AI": [
+      {
+        "path": "10_Sources/Academia/arXiv-2611-10414-Track-or-Follow-Multi-Agent-Trading-Web-News.md",
+        "link": "[[arXiv-2611-10414-Track-or-Follow-Multi-Agent-Trading-Web-News]]",
+        "topics": [
+          "topic/agentic-ai"
+        ]
+      },
+      {
+        "path": "10_Sources/International-Agencies/FSB-Schindler-Innovation-Resilience-RiskLive-Asia-2026.md",
+        "link": "[[FSB-Schindler-Innovation-Resilience-RiskLive-Asia-2026]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/agentic-ai"
+        ]
+      }
+    ],
+    "MOC - Blockchain-Settlement": [
+      {
+        "path": "10_Sources/Central-Banks/BoE-FCA-Shared-Vision-Tokenisation-UK-Wholesale-Markets-2026.md",
+        "link": "[[BoE-FCA-Shared-Vision-Tokenisation-UK-Wholesale-Markets-2026]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/ECB-Speech-2026-Cipollone-Cash-and-Digital-Euro.md",
+        "link": "[[ECB-Speech-2026-Cipollone-Cash-and-Digital-Euro]]",
+        "topics": [
+          "topic/finance/cbdc",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-Matter-Labs-Prividium-Connect.md",
+        "link": "[[Ledger-Insights-Matter-Labs-Prividium-Connect]]",
+        "topics": [
+          "topic/blockchain-settlement",
+          "topic/tokenisation"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/NYFed-LSE-Emergence-Tokenized-Investment-Funds-Use-Cases.md",
+        "link": "[[NYFed-LSE-Emergence-Tokenized-Investment-Funds-Use-Cases]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/NYFed-LSE-Financial-Stability-Implications-Tokenized-Investment-Funds.md",
+        "link": "[[NYFed-LSE-Financial-Stability-Implications-Tokenized-Investment-Funds]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/blockchain-settlement"
+        ]
+      }
+    ],
+    "MOC - CBDC": [
+      {
+        "path": "10_Sources/Central-Banks/ECB-Speech-2026-Cipollone-Cash-and-Digital-Euro.md",
+        "link": "[[ECB-Speech-2026-Cipollone-Cash-and-Digital-Euro]]",
+        "topics": [
+          "topic/finance/cbdc",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/International-Agencies/IMF-FTN-2025-005-CBDC-Limited-Connectivity-Technology.md",
+        "link": "[[IMF-FTN-2025-005-CBDC-Limited-Connectivity-Technology]]",
+        "topics": [
+          "topic/finance/cbdc"
+        ]
+      }
+    ],
+    "MOC - Finance": [
+      {
+        "path": "10_Sources/Central-Banks/BoE-FCA-Shared-Vision-Tokenisation-UK-Wholesale-Markets-2026.md",
+        "link": "[[BoE-FCA-Shared-Vision-Tokenisation-UK-Wholesale-Markets-2026]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/ESMA-ETSG-Call-Nominations-Tokenisation-Standards-Group-2026.md",
+        "link": "[[ESMA-ETSG-Call-Nominations-Tokenisation-Standards-Group-2026]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/tokenisation"
+        ]
+      },
+      {
+        "path": "10_Sources/International-Agencies/FSB-Peer-Review-Turkiye-Crypto-Stablecoins-2026.md",
+        "link": "[[FSB-Peer-Review-Turkiye-Crypto-Stablecoins-2026]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/finance"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/HKMA-SFC-Tokenisation-Seminar-Project-Ensemble-2026.md",
+        "link": "[[HKMA-SFC-Tokenisation-Seminar-Project-Ensemble-2026]]",
+        "topics": [
+          "topic/finance/tokenised-deposits",
+          "topic/finance/market-infrastructure",
+          "topic/law/securities"
+        ]
+      },
+      {
+        "path": "10_Sources/International-Agencies/IMF-FTN-2025-002-Digital-Money-Cross-Border-Flows.md",
+        "link": "[[IMF-FTN-2025-002-Digital-Money-Cross-Border-Flows]]",
+        "topics": [
+          "topic/tokenisation",
+          "topic/finance"
+        ]
+      },
+      {
+        "path": "10_Sources/International-Agencies/IMF-GFSR-2026-10-Tokenization-Chapter.md",
+        "link": "[[IMF-GFSR-2026-10-Tokenization-Chapter]]",
+        "topics": [
+          "topic/tokenisation",
+          "topic/finance/market-infrastructure"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-Formation-Securities-Solana-Tokenized-Securities-Venue.md",
+        "link": "[[Ledger-Insights-Formation-Securities-Solana-Tokenized-Securities-Venue]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/law/securities"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-Morgan-Stanley-Vinyl-Equity-Transfer-Agent.md",
+        "link": "[[Ledger-Insights-Morgan-Stanley-Vinyl-Equity-Transfer-Agent]]",
+        "topics": [
+          "topic/law/securities",
+          "topic/finance/market-infrastructure"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-OKXICE-Tokenized-Securities-Venue-Launch.md",
+        "link": "[[Ledger-Insights-OKXICE-Tokenized-Securities-Venue-Launch]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/law/securities"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-Project-Faro-Bank-Stablecoin-Joint-Venture.md",
+        "link": "[[Ledger-Insights-Project-Faro-Bank-Stablecoin-Joint-Venture]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/finance/tokenised-deposits"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/NYFed-LSE-Emergence-Tokenized-Investment-Funds-Use-Cases.md",
+        "link": "[[NYFed-LSE-Emergence-Tokenized-Investment-Funds-Use-Cases]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/NYFed-LSE-Financial-Stability-Implications-Tokenized-Investment-Funds.md",
+        "link": "[[NYFed-LSE-Financial-Stability-Implications-Tokenized-Investment-Funds]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/UST-TBAC-Minutes-2026-11-03-Stablecoins-Bill-Demand-FY2027-Gap.md",
+        "link": "[[UST-TBAC-Minutes-2026-11-03-Stablecoins-Bill-Demand-FY2027-Gap]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/finance"
+        ]
+      }
+    ],
+    "MOC - Law": [
+      {
+        "path": "10_Sources/Central-Banks/BCB-Resolution-519-Authorisation-Virtual-Asset-Service-Providers-2025.md",
+        "link": "[[BCB-Resolution-519-Authorisation-Virtual-Asset-Service-Providers-2025]]",
+        "topics": [
+          "topic/law",
+          "topic/tokenisation"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/BoE-FCA-Joint-Regulation-Systemic-Stablecoin-Issuers-2026.md",
+        "link": "[[BoE-FCA-Joint-Regulation-Systemic-Stablecoin-Issuers-2026]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law"
+        ]
+      },
+      {
+        "path": "10_Sources/Law-Regulation/Fed-FR-2026-19899-Application-Procedures-Subsidiary-Issue-Payment-Stablecoins.md",
+        "link": "[[Fed-FR-2026-19899-Application-Procedures-Subsidiary-Issue-Payment-Stablecoins]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/HKMA-SFC-Tokenisation-Seminar-Project-Ensemble-2026.md",
+        "link": "[[HKMA-SFC-Tokenisation-Seminar-Project-Ensemble-2026]]",
+        "topics": [
+          "topic/finance/tokenised-deposits",
+          "topic/finance/market-infrastructure",
+          "topic/law/securities"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-Formation-Securities-Solana-Tokenized-Securities-Venue.md",
+        "link": "[[Ledger-Insights-Formation-Securities-Solana-Tokenized-Securities-Venue]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/law/securities"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-Morgan-Stanley-Vinyl-Equity-Transfer-Agent.md",
+        "link": "[[Ledger-Insights-Morgan-Stanley-Vinyl-Equity-Transfer-Agent]]",
+        "topics": [
+          "topic/law/securities",
+          "topic/finance/market-infrastructure"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-NZ-FMA-Stablecoin-Consultation.md",
+        "link": "[[Ledger-Insights-NZ-FMA-Stablecoin-Consultation]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law/securities"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-OKXICE-Tokenized-Securities-Venue-Launch.md",
+        "link": "[[Ledger-Insights-OKXICE-Tokenized-Securities-Venue-Launch]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/law/securities"
+        ]
+      },
+      {
+        "path": "10_Sources/Law-Regulation/Treasury-FR-2026-19966-Stablecoin-Certification-Review-Committee-Procedures.md",
+        "link": "[[Treasury-FR-2026-19966-Stablecoin-Certification-Review-Committee-Procedures]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law"
+        ]
+      }
+    ],
+    "MOC - Property-Rights": [
+      {
+        "path": "10_Sources/Central-Banks/BCB-Resolution-520-Constitution-Operation-Virtual-Asset-Service-Providers-2025.md",
+        "link": "[[BCB-Resolution-520-Constitution-Operation-Virtual-Asset-Service-Providers-2025]]",
+        "topics": [
+          "topic/law/property-rights",
+          "topic/tokenisation"
+        ]
+      }
+    ],
+    "MOC - Stablecoins": [
+      {
+        "path": "10_Sources/Central-Banks/BoE-FCA-Joint-Regulation-Systemic-Stablecoin-Issuers-2026.md",
+        "link": "[[BoE-FCA-Joint-Regulation-Systemic-Stablecoin-Issuers-2026]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/BoE-Wilkins-Money-and-Power-Stablecoins-Dollar-Dominance-2026.md",
+        "link": "[[BoE-Wilkins-Money-and-Power-Stablecoins-Dollar-Dominance-2026]]",
+        "topics": [
+          "topic/finance/stablecoins"
+        ]
+      },
+      {
+        "path": "10_Sources/Law-Regulation/Fed-FR-2026-19899-Application-Procedures-Subsidiary-Issue-Payment-Stablecoins.md",
+        "link": "[[Fed-FR-2026-19899-Application-Procedures-Subsidiary-Issue-Payment-Stablecoins]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law"
+        ]
+      },
+      {
+        "path": "10_Sources/International-Agencies/FSB-Peer-Review-Turkiye-Crypto-Stablecoins-2026.md",
+        "link": "[[FSB-Peer-Review-Turkiye-Crypto-Stablecoins-2026]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/finance"
+        ]
+      },
+      {
+        "path": "10_Sources/International-Agencies/FSB-Schindler-Innovation-Resilience-RiskLive-Asia-2026.md",
+        "link": "[[FSB-Schindler-Innovation-Resilience-RiskLive-Asia-2026]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/agentic-ai"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-NZ-FMA-Stablecoin-Consultation.md",
+        "link": "[[Ledger-Insights-NZ-FMA-Stablecoin-Consultation]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law/securities"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-PNC-Incoming-Stablecoins-Corporate-Clients.md",
+        "link": "[[Ledger-Insights-PNC-Incoming-Stablecoins-Corporate-Clients]]",
+        "topics": [
+          "topic/finance/stablecoins"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-Project-Faro-Bank-Stablecoin-Joint-Venture.md",
+        "link": "[[Ledger-Insights-Project-Faro-Bank-Stablecoin-Joint-Venture]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/finance/tokenised-deposits"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-SBI-Invests-Erebor-Stablecoin-Bank.md",
+        "link": "[[Ledger-Insights-SBI-Invests-Erebor-Stablecoin-Bank]]",
+        "topics": [
+          "topic/finance/stablecoins"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/NYFed-LSE-Stablecoins-and-Crypto-Shocks-Update-2025.md",
+        "link": "[[NYFed-LSE-Stablecoins-and-Crypto-Shocks-Update-2025]]",
+        "topics": [
+          "topic/finance/stablecoins"
+        ]
+      },
+      {
+        "path": "10_Sources/Law-Regulation/Treasury-FR-2026-19966-Stablecoin-Certification-Review-Committee-Procedures.md",
+        "link": "[[Treasury-FR-2026-19966-Stablecoin-Certification-Review-Committee-Procedures]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/UST-TBAC-Minutes-2026-11-03-Stablecoins-Bill-Demand-FY2027-Gap.md",
+        "link": "[[UST-TBAC-Minutes-2026-11-03-Stablecoins-Bill-Demand-FY2027-Gap]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/finance"
+        ]
+      }
+    ]
+  },
+  "unmapped": [],
+  "map": {
+    "configured": {
+      "topic/finance": "MOC - Finance",
+      "topic/finance/stablecoins": "MOC - Stablecoins",
+      "topic/finance/cbdc": "MOC - CBDC",
+      "topic/finance/monetary-hierarchy": "MOC - Monetary-Hierarchy",
+      "topic/finance/seigniorage-reserves": "MOC - Seigniorage-and-Reserves",
+      "topic/law": "MOC - Law",
+      "topic/law/property-rights": "MOC - Property-Rights",
+      "topic/law/digital-assets": "MOC - Private-Law-Convergence",
+      "topic/blockchain-settlement": "MOC - Blockchain-Settlement",
+      "topic/agentic-ai": "MOC - Agentic-AI",
+      "topic/carbon-credits": "MOC - Carbon-Credits",
+      "topic/real-estate": "MOC - Real-Estate"
+    },
+    "derived_from_moc_frontmatter": {},
+    "ambiguous": []
+  }
+}

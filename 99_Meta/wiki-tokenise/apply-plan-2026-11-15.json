@@ -1,0 +1,328 @@
+{
+  "vault": "/Users/bernie/obsidian/wiki-tokenise",
+  "generated_by": "wiki_tool.py tk-plan",
+  "generated_at": "2026-11-14T17:13:29Z",
+  "scan": "/Users/bernie/obsidian/wiki-tokenise/99_Meta/wiki-tokenise/wiki-scan-2026-11-15.json",
+  "changes": [
+    {
+      "path": "10_Sources/Academia/arXiv-2611-10414-Track-or-Follow-Multi-Agent-Trading-Web-News.md",
+      "topic": [
+        "topic/agentic-ai"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "65989605f96d1eec5eee75dbd65b11a49ee32207dafb59d969877fed8f624ac0",
+      "wiki_indexed": "2026-11-14T17:13:29Z"
+    },
+    {
+      "path": "10_Sources/Central-Banks/BCB-Resolution-519-Authorisation-Virtual-Asset-Service-Providers-2025.md",
+      "topic": [
+        "topic/law",
+        "topic/tokenisation"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "a16c967614a844a36cda9fd80b9123eafdad55d1b3a31d86527f86a5b6f47bc0",
+      "wiki_indexed": "2026-11-14T17:13:29Z"
+    },
+    {
+      "path": "10_Sources/Central-Banks/BCB-Resolution-520-Constitution-Operation-Virtual-Asset-Service-Providers-2025.md",
+      "topic": [
+        "topic/law/property-rights",
+        "topic/tokenisation"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "b5ac8c6e869f467f67949f358ae17fe033b33e2cbf10e4313e22fd9dacc088e1",
+      "wiki_indexed": "2026-11-14T17:13:29Z"
+    },
+    {
+      "path": "10_Sources/Central-Banks/BoE-FCA-Joint-Regulation-Systemic-Stablecoin-Issuers-2026.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/law"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "2a5b03843978479ccfe1b55bba5c746e64a4290cbab73a26e07502c8ded7db6f",
+      "wiki_indexed": "2026-11-14T17:13:29Z"
+    },
+    {
+      "path": "10_Sources/Central-Banks/BoE-FCA-Shared-Vision-Tokenisation-UK-Wholesale-Markets-2026.md",
+      "topic": [
+        "topic/finance/market-infrastructure",
+        "topic/blockchain-settlement"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "d55f40e0d5dcd4d9317ffbd3a5be2969a1bf0035de1b1c704af01c32251e7e38",
+      "wiki_indexed": "2026-11-14T17:13:29Z"
+    },
+    {
+      "path": "10_Sources/Central-Banks/BoE-Wilkins-Money-and-Power-Stablecoins-Dollar-Dominance-2026.md",
+      "topic": [
+        "topic/finance/stablecoins"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "3cd847e6975e70e1f178a6a8bb8f1efd79f266410bea86dd4fbed74c0fa3f9fb",
+      "wiki_indexed": "2026-11-14T17:13:29Z"
+    },
+    {
+      "path": "10_Sources/Central-Banks/ECB-Speech-2026-Cipollone-Cash-and-Digital-Euro.md",
+      "topic": [
+        "topic/finance/cbdc",
+        "topic/blockchain-settlement"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "9ebfd49896965bd7b1439e83b09ffdb998633275b48a68bc86f4c39f42cd9bbd",
+      "wiki_indexed": "2026-11-14T17:13:29Z"
+    },
+    {
+      "path": "10_Sources/Central-Banks/ESMA-ETSG-Call-Nominations-Tokenisation-Standards-Group-2026.md",
+      "topic": [
+        "topic/finance/market-infrastructure",
+        "topic/tokenisation"
+      ],
+      "subject": [
+        "subject/esma"
+      ],
+      "wiki_role": "wiki",
+      "wiki_hash": "30b83bded869ba3e2c713666c80c1293b67e4bd657e6a7f9aef4e2ed30b350f2",
+      "wiki_indexed": "2026-11-14T17:13:29Z"
+    },
+    {
+      "path": "10_Sources/Central-Banks/HKMA-SFC-Tokenisation-Seminar-Project-Ensemble-2026.md",
+      "topic": [
+        "topic/finance/tokenised-deposits",
+        "topic/finance/market-infrastructure",
+        "topic/law/securities"
+      ],
+      "subject": [
+        "subject/hkma"
+      ],
+      "wiki_role": "wiki",
+      "wiki_hash": "7123a7d40e1645ebb53ad288ad7f17564c848820c3f92e882aebaeffd7105e99",
+      "wiki_indexed": "2026-11-14T17:13:29Z"
+    },
+    {
+      "path": "10_Sources/Central-Banks/NYFed-LSE-Emergence-Tokenized-Investment-Funds-Use-Cases.md",
+      "topic": [
+        "topic/finance/market-infrastructure",
+        "topic/blockchain-settlement"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "1963d4c0ca9cacb72242026464c453f76e95dbf26a029d9cdfa50b3159880df2",
+      "wiki_indexed": "2026-11-14T17:13:29Z"
+    },
+    {
+      "path": "10_Sources/Central-Banks/NYFed-LSE-Financial-Stability-Implications-Tokenized-Investment-Funds.md",
+      "topic": [
+        "topic/finance/market-infrastructure",
+        "topic/blockchain-settlement"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "078013bebd8ac2bd39491d7ce3027a4899e22bcc85ebabae6c1314c6d481f417",
+      "wiki_indexed": "2026-11-14T17:13:29Z"
+    },
+    {
+      "path": "10_Sources/Central-Banks/NYFed-LSE-Stablecoins-and-Crypto-Shocks-Update-2025.md",
+      "topic": [
+        "topic/finance/stablecoins"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "fd27ca7eba7834c899f770c43a47dd70017d829f6300839e6daa75d87615c270",
+      "wiki_indexed": "2026-11-14T17:13:29Z"
+    },
+    {
+      "path": "10_Sources/Central-Banks/UST-TBAC-Minutes-2026-11-03-Stablecoins-Bill-Demand-FY2027-Gap.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/finance"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "570da80a5c4d29cc2a3c2669a7fe29bc6304ce5abc2e9642e0ac4a1a86676295",
+      "wiki_indexed": "2026-11-14T17:13:29Z"
+    },
+    {
+      "path": "10_Sources/Industry-Press/Ledger-Insights-Formation-Securities-Solana-Tokenized-Securities-Venue.md",
+      "topic": [
+        "topic/finance/market-infrastructure",
+        "topic/law/securities"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "2fd29cd3670205ca83960b8709b74795ae3943933631d8a0305e4b1fd96bedfc",
+      "wiki_indexed": "2026-11-14T17:13:29Z"
+    },
+    {
+      "path": "10_Sources/Industry-Press/Ledger-Insights-Matter-Labs-Prividium-Connect.md",
+      "topic": [
+        "topic/blockchain-settlement",
+        "topic/tokenisation"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "d21565e2caed4e5741748f0321b4348a18ab7d342acda66b96dbff8e9b6b23d9",
+      "wiki_indexed": "2026-11-14T17:13:29Z"
+    },
+    {
+      "path": "10_Sources/Industry-Press/Ledger-Insights-Morgan-Stanley-Vinyl-Equity-Transfer-Agent.md",
+      "topic": [
+        "topic/law/securities",
+        "topic/finance/market-infrastructure"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "1f5906f951757653588f36c5e0a18a65687c747ce8e9e912e2b94935d339ba38",
+      "wiki_indexed": "2026-11-14T17:13:29Z"
+    },
+    {
+      "path": "10_Sources/Industry-Press/Ledger-Insights-NZ-FMA-Stablecoin-Consultation.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/law/securities"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "ef29ede44a88babfb8198d9282b71716e64a6174c1fc0fc72b9aa5bf10915962",
+      "wiki_indexed": "2026-11-14T17:13:29Z"
+    },
+    {
+      "path": "10_Sources/Industry-Press/Ledger-Insights-OKXICE-Tokenized-Securities-Venue-Launch.md",
+      "topic": [
+        "topic/finance/market-infrastructure",
+        "topic/law/securities"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "be3443329d436c3ba4dc040255ed704cf5d076e88049289bcf9a6f6cb758b30e",
+      "wiki_indexed": "2026-11-14T17:13:29Z"
+    },
+    {
+      "path": "10_Sources/Industry-Press/Ledger-Insights-PNC-Incoming-Stablecoins-Corporate-Clients.md",
+      "topic": [
+        "topic/finance/stablecoins"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "85b23897768f7d33adab97359a84624e0d9a170c82d3a9c472eee2ccbd0248c1",
+      "wiki_indexed": "2026-11-14T17:13:29Z"
+    },
+    {
+      "path": "10_Sources/Industry-Press/Ledger-Insights-Project-Faro-Bank-Stablecoin-Joint-Venture.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/finance/tokenised-deposits"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "3809fa13d1391460d6612af79f26687223f59dd7e043af1fa10a2d92e63cff3f",
+      "wiki_indexed": "2026-11-14T17:13:29Z"
+    },
+    {
+      "path": "10_Sources/Industry-Press/Ledger-Insights-SBI-Invests-Erebor-Stablecoin-Bank.md",
+      "topic": [
+        "topic/finance/stablecoins"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "35ffb60a61d130f5186b54a21b48a65ffa0c95cb3bf4163469af9e87d0a8e153",
+      "wiki_indexed": "2026-11-14T17:13:29Z"
+    },
+    {
+      "path": "10_Sources/International-Agencies/FSB-Peer-Review-Turkiye-Crypto-Stablecoins-2026.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/finance"
+      ],
+      "subject": [
+        "subject/fsb"
+      ],
+      "wiki_role": "wiki",
+      "wiki_hash": "ed1a70bcc45b4f855866c57132467593c779f14e55e42199705fc7d297bc3799",
+      "wiki_indexed": "2026-11-14T17:13:29Z"
+    },
+    {
+      "path": "10_Sources/International-Agencies/FSB-Schindler-Innovation-Resilience-RiskLive-Asia-2026.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/agentic-ai"
+      ],
+      "subject": [
+        "subject/fsb"
+      ],
+      "wiki_role": "wiki",
+      "wiki_hash": "c38271bdf20ad6bbb49918ac41c582e7d2a9abd197df0f31d12470265c650f43",
+      "wiki_indexed": "2026-11-14T17:13:29Z"
+    },
+    {
+      "path": "10_Sources/International-Agencies/IMF-FTN-2025-002-Digital-Money-Cross-Border-Flows.md",
+      "topic": [
+        "topic/tokenisation",
+        "topic/finance"
+      ],
+      "subject": [
+        "subject/imf"
+      ],
+      "wiki_role": "wiki",
+      "wiki_hash": "dfa4fc21ed4f6e5dec465f317a406783f11f5070f464a69b958b228a2b3c7ef6",
+      "wiki_indexed": "2026-11-14T17:13:29Z"
+    },
+    {
+      "path": "10_Sources/International-Agencies/IMF-FTN-2025-005-CBDC-Limited-Connectivity-Technology.md",
+      "topic": [
+        "topic/finance/cbdc"
+      ],
+      "subject": [
+        "subject/imf"
+      ],
+      "wiki_role": "wiki",
+      "wiki_hash": "b3bdf2816c49714668560adce1b4ca45c6ddc18741d4dafa096f6e36a256ba62",
+      "wiki_indexed": "2026-11-14T17:13:29Z"
+    },
+    {
+      "path": "10_Sources/International-Agencies/IMF-GFSR-2026-10-Tokenization-Chapter.md",
+      "topic": [
+        "topic/tokenisation",
+        "topic/finance/market-infrastructure"
+      ],
+      "subject": [
+        "subject/imf"
+      ],
+      "wiki_role": "wiki",
+      "wiki_hash": "4c6e8eb4ef2a3894c0ba1d256d4fa47d915dba1418b6b951c366ded5f3978156",
+      "wiki_indexed": "2026-11-14T17:13:29Z"
+    },
+    {
+      "path": "10_Sources/Law-Regulation/Fed-FR-2026-19899-Application-Procedures-Subsidiary-Issue-Payment-Stablecoins.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/law"
+      ],
+      "subject": [
+        "subject/federal-reserve"
+      ],
+      "wiki_role": "wiki",
+      "wiki_hash": "d043ef66d8cef289fc312d8b8b71637b34a65bd66916d726493ab8a0a975b274",
+      "wiki_indexed": "2026-11-14T17:13:29Z"
+    },
+    {
+      "path": "10_Sources/Law-Regulation/Treasury-FR-2026-19966-Stablecoin-Certification-Review-Committee-Procedures.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/law"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "667fe638cc2d4b3289fc4b74641ee4141c8d1e6d3cd81afd97166fe0c60f8a52",
+      "wiki_indexed": "2026-11-14T17:13:29Z"
+    }
+  ],
+  "off_vocabulary": []
+}

@@ -1,0 +1,257 @@
+{
+  "vault": "/Users/bernie/obsidian/wiki-tokenise",
+  "generated_by": "wiki_tool.py tk-plan",
+  "generated_at": "2026-11-21T17:09:01Z",
+  "scan": "/Users/bernie/obsidian/wiki-tokenise/99_Meta/wiki-tokenise/wiki-scan-2026-11-22.json",
+  "changes": [
+    {
+      "path": "10_Sources/Academia/arXiv-2610-21491-NEST-Stale-Robust-Tokenized-Stock-Measurement.md",
+      "topic": [
+        "topic/finance/market-infrastructure",
+        "topic/law/securities"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "7420473004a1fe8d70bedbc9816635e7cf1d53de218f49026a12233b9abfe9b1",
+      "wiki_indexed": "2026-11-21T17:09:01Z"
+    },
+    {
+      "path": "10_Sources/Academia/arXiv-2611-11657-Inside-Trading-Loop-LLM-Agents.md",
+      "topic": [
+        "topic/agentic-ai",
+        "topic/finance"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "041e96030416e78e705e3598fe9adf27aaf15a61c5b9d8ce76633f0d4a397806",
+      "wiki_indexed": "2026-11-21T17:09:01Z"
+    },
+    {
+      "path": "10_Sources/Academia/arXiv-2611-22177-Only-Edge-Memorized-LLM-Trading-Agents-Earnings.md",
+      "topic": [
+        "topic/agentic-ai",
+        "topic/finance"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "4f7a489b9a9bb56089ab666f9a11e9d9d230fd42b567b0eca7e9d56b7e4c0860",
+      "wiki_indexed": "2026-11-21T17:09:01Z"
+    },
+    {
+      "path": "10_Sources/Academia/arXiv-2611-24989-Signed-Valid-Unauthorized-Authority-Closure.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/agentic-ai"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "b6bba4484078b66e87b3a86886013db5cf6604638d6b60635ffa23aa7d39c404",
+      "wiki_indexed": "2026-11-21T17:09:01Z"
+    },
+    {
+      "path": "10_Sources/Academia/arXiv-2611-25821-Signed-but-Unbound-Agent-Commerce-Wallet-Signatures.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/agentic-ai"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "3cc1c1b39e9f2892d63337ef023f4e1ba1a5bdd3cec2e8a70238c8d21958e971",
+      "wiki_indexed": "2026-11-21T17:09:01Z"
+    },
+    {
+      "path": "10_Sources/Academia/arXiv-2611-26180-Stablecoin-Runs-Safe-Asset-Stress-Signals.md",
+      "topic": [
+        "topic/finance/stablecoins"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "43d50667d4b73ab6e6608bab0a490abad4fe8265b883462529b2cf46caa14588",
+      "wiki_indexed": "2026-11-21T17:09:01Z"
+    },
+    {
+      "path": "10_Sources/Central-Banks/ECB-Speech-2026-Lagarde-Acting-in-Time.md",
+      "topic": [
+        "topic/finance/cbdc",
+        "topic/finance/market-infrastructure",
+        "topic/blockchain-settlement"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "af540ac5842bc8419c059f767f5d4082359e9115e310dd9af3560eb46d5e9086",
+      "wiki_indexed": "2026-11-21T17:09:01Z"
+    },
+    {
+      "path": "10_Sources/Central-Banks/HKMA-HKIMR-AI-Adoption-Governance-Report-Agentic-2026.md",
+      "topic": [
+        "topic/agentic-ai",
+        "topic/finance"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "e4bacdc6c3a54fbd50ff5eed8e3611c6d7a7b1b6227c289491374d42b3e63004",
+      "wiki_indexed": "2026-11-21T17:09:01Z"
+    },
+    {
+      "path": "10_Sources/Central-Banks/HKMA-Swift-Ledger-Project-Ensemble-Cross-Border-Interoperability-2026.md",
+      "topic": [
+        "topic/finance/tokenised-deposits",
+        "topic/blockchain-settlement"
+      ],
+      "subject": [
+        "subject/hkma"
+      ],
+      "wiki_role": "wiki",
+      "wiki_hash": "815c0dfdc700b82f05e596310d8f1f7132b8416a17a60fa0905e7c0b50a5be47",
+      "wiki_indexed": "2026-11-21T17:09:01Z"
+    },
+    {
+      "path": "10_Sources/Central-Banks/MAS-Chia-SFF-2026-Keynote-Foundation-to-Scale.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/blockchain-settlement",
+        "topic/agentic-ai"
+      ],
+      "subject": [
+        "subject/mas"
+      ],
+      "wiki_role": "wiki",
+      "wiki_hash": "dc11393ba90956207f397ae77b9b97411fd35b3091b7188ead281ee63339b474",
+      "wiki_indexed": "2026-11-21T17:09:01Z"
+    },
+    {
+      "path": "10_Sources/Central-Banks/MAS-FFI-Initiatives-National-AI-Missions-Agentic-Money-Sandbox-2026.md",
+      "topic": [
+        "topic/agentic-ai",
+        "topic/finance"
+      ],
+      "subject": [
+        "subject/mas"
+      ],
+      "wiki_role": "wiki",
+      "wiki_hash": "2c5767924698cfb8432286db77cc530cd66b03c6eb926b450d3bdbd1fe976957",
+      "wiki_indexed": "2026-11-21T17:09:01Z"
+    },
+    {
+      "path": "10_Sources/Central-Banks/NYFed-LSE-Interoperability-Blockchain-Systems-Future-Payments.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/blockchain-settlement"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "9dc6aa988e636711313a90668001a028718b7cc510a637a6fc0a28560a2bbec1",
+      "wiki_indexed": "2026-11-21T17:09:01Z"
+    },
+    {
+      "path": "10_Sources/Industry-Press/Ledger-Insights-Ant-DBS-Franklin-Templeton-Whale-Tokenized-Deposit-MMF-Switching.md",
+      "topic": [
+        "topic/finance/tokenised-deposits",
+        "topic/blockchain-settlement"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "47d61f0bcce70f7e64ddd77d283bca1dd160c10798de484c67b06555c30d47bb",
+      "wiki_indexed": "2026-11-21T17:09:01Z"
+    },
+    {
+      "path": "10_Sources/Industry-Press/Ledger-Insights-BNY-SWIAT-Collateral-Mobility-Pilot.md",
+      "topic": [
+        "topic/finance/market-infrastructure",
+        "topic/blockchain-settlement"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "692311623708b556b1adc9d880ddffb7c5e833ae1bccba65411c3db7bc186996",
+      "wiki_indexed": "2026-11-21T17:09:01Z"
+    },
+    {
+      "path": "10_Sources/Industry-Press/Ledger-Insights-DBS-24-7-USDC-Minting-Burning.md",
+      "topic": [
+        "topic/finance/stablecoins"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "75186f8fd3802895943d5b594351884112bc021c64edb53a929500793f544af7",
+      "wiki_indexed": "2026-11-21T17:09:01Z"
+    },
+    {
+      "path": "10_Sources/Industry-Press/Ledger-Insights-Hyundai-Card-JP-Morgan-AI-Agent-Treasury-Payments.md",
+      "topic": [
+        "topic/agentic-ai",
+        "topic/blockchain-settlement"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "f86d779cb88fe39cc9c0403eabab0f010d136b5f9edd40ab86ddbb67f49307ba",
+      "wiki_indexed": "2026-11-21T17:09:01Z"
+    },
+    {
+      "path": "10_Sources/Industry-Press/Ledger-Insights-MAS-Tokenized-Bills-Scale-Up-S100m.md",
+      "topic": [
+        "topic/finance/cbdc",
+        "topic/finance/market-infrastructure"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "cf0922a2786e2255f227ebabf31cce6816617c08509b9d28ebaada44d42ee103",
+      "wiki_indexed": "2026-11-21T17:09:01Z"
+    },
+    {
+      "path": "10_Sources/Industry-Press/Ledger-Insights-OCBC-StanChart-StraitsX-Cross-Bank-Tokenized-Deposit-Payments.md",
+      "topic": [
+        "topic/finance/tokenised-deposits",
+        "topic/blockchain-settlement"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "dacc27be229d0bf3dccb6038d47b1d14af757075e48bd7d3e5a323e2afe5a647",
+      "wiki_indexed": "2026-11-21T17:09:01Z"
+    },
+    {
+      "path": "10_Sources/Industry-Press/Ledger-Insights-Ocree-CSE-Apex-Tokenized-Real-Estate-Pilot.md",
+      "topic": [
+        "topic/real-estate",
+        "topic/law/securities"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "8f043af3fe5026cdbbb362919d88dcfc26cadfadc9612afe65b22791cc4027f6",
+      "wiki_indexed": "2026-11-21T17:09:01Z"
+    },
+    {
+      "path": "10_Sources/Industry-Press/Ledger-Insights-Project-Guardian-Tokenized-Collateral-Eligible-Token.md",
+      "topic": [
+        "topic/finance/market-infrastructure",
+        "topic/law/property-rights"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "884cbbfb18406c14b7fe24890db4e95a3c5476160aafcd7908cbbced62aae687",
+      "wiki_indexed": "2026-11-21T17:09:01Z"
+    },
+    {
+      "path": "10_Sources/Law-Regulation/FinCEN-FR-2026-12460-PPSI-Customer-Identification-Program-Proposal.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/law/digital-assets"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "66de678cb153f43ad9fd9e58da888c0780e94435def1dc3cc77c444865a0c1b0",
+      "wiki_indexed": "2026-11-21T17:09:01Z"
+    },
+    {
+      "path": "10_Sources/Law-Regulation/Treasury-FR-2026-16796-GENIUS-Act-Issuance-Offer-Sale-Proposal.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/law/digital-assets"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "6cada33cc3f23c91542cbdfcbc5f35fc8695fe530942cbd992f43cd17a8032f1",
+      "wiki_indexed": "2026-11-21T17:09:01Z"
+    }
+  ],
+  "off_vocabulary": []
+}

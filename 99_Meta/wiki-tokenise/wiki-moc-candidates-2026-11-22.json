@@ -1,0 +1,403 @@
+{
+  "mode": "suggest",
+  "moc_dir": "50_MOCs",
+  "writes": "none (hand-curated MOCs are user-owned)",
+  "considered": 22,
+  "already_linked": 0,
+  "candidates": 44,
+  "groups": {
+    "MOC - Agentic-AI": [
+      {
+        "path": "10_Sources/Academia/arXiv-2611-11657-Inside-Trading-Loop-LLM-Agents.md",
+        "link": "[[arXiv-2611-11657-Inside-Trading-Loop-LLM-Agents]]",
+        "topics": [
+          "topic/agentic-ai",
+          "topic/finance"
+        ]
+      },
+      {
+        "path": "10_Sources/Academia/arXiv-2611-22177-Only-Edge-Memorized-LLM-Trading-Agents-Earnings.md",
+        "link": "[[arXiv-2611-22177-Only-Edge-Memorized-LLM-Trading-Agents-Earnings]]",
+        "topics": [
+          "topic/agentic-ai",
+          "topic/finance"
+        ]
+      },
+      {
+        "path": "10_Sources/Academia/arXiv-2611-24989-Signed-Valid-Unauthorized-Authority-Closure.md",
+        "link": "[[arXiv-2611-24989-Signed-Valid-Unauthorized-Authority-Closure]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/agentic-ai"
+        ]
+      },
+      {
+        "path": "10_Sources/Academia/arXiv-2611-25821-Signed-but-Unbound-Agent-Commerce-Wallet-Signatures.md",
+        "link": "[[arXiv-2611-25821-Signed-but-Unbound-Agent-Commerce-Wallet-Signatures]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/agentic-ai"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/HKMA-HKIMR-AI-Adoption-Governance-Report-Agentic-2026.md",
+        "link": "[[HKMA-HKIMR-AI-Adoption-Governance-Report-Agentic-2026]]",
+        "topics": [
+          "topic/agentic-ai",
+          "topic/finance"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-Hyundai-Card-JP-Morgan-AI-Agent-Treasury-Payments.md",
+        "link": "[[Ledger-Insights-Hyundai-Card-JP-Morgan-AI-Agent-Treasury-Payments]]",
+        "topics": [
+          "topic/agentic-ai",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/MAS-Chia-SFF-2026-Keynote-Foundation-to-Scale.md",
+        "link": "[[MAS-Chia-SFF-2026-Keynote-Foundation-to-Scale]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/blockchain-settlement",
+          "topic/agentic-ai"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/MAS-FFI-Initiatives-National-AI-Missions-Agentic-Money-Sandbox-2026.md",
+        "link": "[[MAS-FFI-Initiatives-National-AI-Missions-Agentic-Money-Sandbox-2026]]",
+        "topics": [
+          "topic/agentic-ai",
+          "topic/finance"
+        ]
+      }
+    ],
+    "MOC - Blockchain-Settlement": [
+      {
+        "path": "10_Sources/Central-Banks/ECB-Speech-2026-Lagarde-Acting-in-Time.md",
+        "link": "[[ECB-Speech-2026-Lagarde-Acting-in-Time]]",
+        "topics": [
+          "topic/finance/cbdc",
+          "topic/finance/market-infrastructure",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/HKMA-Swift-Ledger-Project-Ensemble-Cross-Border-Interoperability-2026.md",
+        "link": "[[HKMA-Swift-Ledger-Project-Ensemble-Cross-Border-Interoperability-2026]]",
+        "topics": [
+          "topic/finance/tokenised-deposits",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-Ant-DBS-Franklin-Templeton-Whale-Tokenized-Deposit-MMF-Switching.md",
+        "link": "[[Ledger-Insights-Ant-DBS-Franklin-Templeton-Whale-Tokenized-Deposit-MMF-Switching]]",
+        "topics": [
+          "topic/finance/tokenised-deposits",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-BNY-SWIAT-Collateral-Mobility-Pilot.md",
+        "link": "[[Ledger-Insights-BNY-SWIAT-Collateral-Mobility-Pilot]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-Hyundai-Card-JP-Morgan-AI-Agent-Treasury-Payments.md",
+        "link": "[[Ledger-Insights-Hyundai-Card-JP-Morgan-AI-Agent-Treasury-Payments]]",
+        "topics": [
+          "topic/agentic-ai",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-OCBC-StanChart-StraitsX-Cross-Bank-Tokenized-Deposit-Payments.md",
+        "link": "[[Ledger-Insights-OCBC-StanChart-StraitsX-Cross-Bank-Tokenized-Deposit-Payments]]",
+        "topics": [
+          "topic/finance/tokenised-deposits",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/MAS-Chia-SFF-2026-Keynote-Foundation-to-Scale.md",
+        "link": "[[MAS-Chia-SFF-2026-Keynote-Foundation-to-Scale]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/blockchain-settlement",
+          "topic/agentic-ai"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/NYFed-LSE-Interoperability-Blockchain-Systems-Future-Payments.md",
+        "link": "[[NYFed-LSE-Interoperability-Blockchain-Systems-Future-Payments]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/blockchain-settlement"
+        ]
+      }
+    ],
+    "MOC - CBDC": [
+      {
+        "path": "10_Sources/Central-Banks/ECB-Speech-2026-Lagarde-Acting-in-Time.md",
+        "link": "[[ECB-Speech-2026-Lagarde-Acting-in-Time]]",
+        "topics": [
+          "topic/finance/cbdc",
+          "topic/finance/market-infrastructure",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-MAS-Tokenized-Bills-Scale-Up-S100m.md",
+        "link": "[[Ledger-Insights-MAS-Tokenized-Bills-Scale-Up-S100m]]",
+        "topics": [
+          "topic/finance/cbdc",
+          "topic/finance/market-infrastructure"
+        ]
+      }
+    ],
+    "MOC - Finance": [
+      {
+        "path": "10_Sources/Academia/arXiv-2610-21491-NEST-Stale-Robust-Tokenized-Stock-Measurement.md",
+        "link": "[[arXiv-2610-21491-NEST-Stale-Robust-Tokenized-Stock-Measurement]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/law/securities"
+        ]
+      },
+      {
+        "path": "10_Sources/Academia/arXiv-2611-11657-Inside-Trading-Loop-LLM-Agents.md",
+        "link": "[[arXiv-2611-11657-Inside-Trading-Loop-LLM-Agents]]",
+        "topics": [
+          "topic/agentic-ai",
+          "topic/finance"
+        ]
+      },
+      {
+        "path": "10_Sources/Academia/arXiv-2611-22177-Only-Edge-Memorized-LLM-Trading-Agents-Earnings.md",
+        "link": "[[arXiv-2611-22177-Only-Edge-Memorized-LLM-Trading-Agents-Earnings]]",
+        "topics": [
+          "topic/agentic-ai",
+          "topic/finance"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/ECB-Speech-2026-Lagarde-Acting-in-Time.md",
+        "link": "[[ECB-Speech-2026-Lagarde-Acting-in-Time]]",
+        "topics": [
+          "topic/finance/cbdc",
+          "topic/finance/market-infrastructure",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/HKMA-HKIMR-AI-Adoption-Governance-Report-Agentic-2026.md",
+        "link": "[[HKMA-HKIMR-AI-Adoption-Governance-Report-Agentic-2026]]",
+        "topics": [
+          "topic/agentic-ai",
+          "topic/finance"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/HKMA-Swift-Ledger-Project-Ensemble-Cross-Border-Interoperability-2026.md",
+        "link": "[[HKMA-Swift-Ledger-Project-Ensemble-Cross-Border-Interoperability-2026]]",
+        "topics": [
+          "topic/finance/tokenised-deposits",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-Ant-DBS-Franklin-Templeton-Whale-Tokenized-Deposit-MMF-Switching.md",
+        "link": "[[Ledger-Insights-Ant-DBS-Franklin-Templeton-Whale-Tokenized-Deposit-MMF-Switching]]",
+        "topics": [
+          "topic/finance/tokenised-deposits",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-BNY-SWIAT-Collateral-Mobility-Pilot.md",
+        "link": "[[Ledger-Insights-BNY-SWIAT-Collateral-Mobility-Pilot]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-MAS-Tokenized-Bills-Scale-Up-S100m.md",
+        "link": "[[Ledger-Insights-MAS-Tokenized-Bills-Scale-Up-S100m]]",
+        "topics": [
+          "topic/finance/cbdc",
+          "topic/finance/market-infrastructure"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-OCBC-StanChart-StraitsX-Cross-Bank-Tokenized-Deposit-Payments.md",
+        "link": "[[Ledger-Insights-OCBC-StanChart-StraitsX-Cross-Bank-Tokenized-Deposit-Payments]]",
+        "topics": [
+          "topic/finance/tokenised-deposits",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-Project-Guardian-Tokenized-Collateral-Eligible-Token.md",
+        "link": "[[Ledger-Insights-Project-Guardian-Tokenized-Collateral-Eligible-Token]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/law/property-rights"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/MAS-FFI-Initiatives-National-AI-Missions-Agentic-Money-Sandbox-2026.md",
+        "link": "[[MAS-FFI-Initiatives-National-AI-Missions-Agentic-Money-Sandbox-2026]]",
+        "topics": [
+          "topic/agentic-ai",
+          "topic/finance"
+        ]
+      }
+    ],
+    "MOC - Law": [
+      {
+        "path": "10_Sources/Academia/arXiv-2610-21491-NEST-Stale-Robust-Tokenized-Stock-Measurement.md",
+        "link": "[[arXiv-2610-21491-NEST-Stale-Robust-Tokenized-Stock-Measurement]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/law/securities"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-Ocree-CSE-Apex-Tokenized-Real-Estate-Pilot.md",
+        "link": "[[Ledger-Insights-Ocree-CSE-Apex-Tokenized-Real-Estate-Pilot]]",
+        "topics": [
+          "topic/real-estate",
+          "topic/law/securities"
+        ]
+      }
+    ],
+    "MOC - Private-Law-Convergence": [
+      {
+        "path": "10_Sources/Law-Regulation/FinCEN-FR-2026-12460-PPSI-Customer-Identification-Program-Proposal.md",
+        "link": "[[FinCEN-FR-2026-12460-PPSI-Customer-Identification-Program-Proposal]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law/digital-assets"
+        ]
+      },
+      {
+        "path": "10_Sources/Law-Regulation/Treasury-FR-2026-16796-GENIUS-Act-Issuance-Offer-Sale-Proposal.md",
+        "link": "[[Treasury-FR-2026-16796-GENIUS-Act-Issuance-Offer-Sale-Proposal]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law/digital-assets"
+        ]
+      }
+    ],
+    "MOC - Property-Rights": [
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-Project-Guardian-Tokenized-Collateral-Eligible-Token.md",
+        "link": "[[Ledger-Insights-Project-Guardian-Tokenized-Collateral-Eligible-Token]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/law/property-rights"
+        ]
+      }
+    ],
+    "MOC - Real-Estate": [
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-Ocree-CSE-Apex-Tokenized-Real-Estate-Pilot.md",
+        "link": "[[Ledger-Insights-Ocree-CSE-Apex-Tokenized-Real-Estate-Pilot]]",
+        "topics": [
+          "topic/real-estate",
+          "topic/law/securities"
+        ]
+      }
+    ],
+    "MOC - Stablecoins": [
+      {
+        "path": "10_Sources/Academia/arXiv-2611-24989-Signed-Valid-Unauthorized-Authority-Closure.md",
+        "link": "[[arXiv-2611-24989-Signed-Valid-Unauthorized-Authority-Closure]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/agentic-ai"
+        ]
+      },
+      {
+        "path": "10_Sources/Academia/arXiv-2611-25821-Signed-but-Unbound-Agent-Commerce-Wallet-Signatures.md",
+        "link": "[[arXiv-2611-25821-Signed-but-Unbound-Agent-Commerce-Wallet-Signatures]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/agentic-ai"
+        ]
+      },
+      {
+        "path": "10_Sources/Academia/arXiv-2611-26180-Stablecoin-Runs-Safe-Asset-Stress-Signals.md",
+        "link": "[[arXiv-2611-26180-Stablecoin-Runs-Safe-Asset-Stress-Signals]]",
+        "topics": [
+          "topic/finance/stablecoins"
+        ]
+      },
+      {
+        "path": "10_Sources/Law-Regulation/FinCEN-FR-2026-12460-PPSI-Customer-Identification-Program-Proposal.md",
+        "link": "[[FinCEN-FR-2026-12460-PPSI-Customer-Identification-Program-Proposal]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law/digital-assets"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-DBS-24-7-USDC-Minting-Burning.md",
+        "link": "[[Ledger-Insights-DBS-24-7-USDC-Minting-Burning]]",
+        "topics": [
+          "topic/finance/stablecoins"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/MAS-Chia-SFF-2026-Keynote-Foundation-to-Scale.md",
+        "link": "[[MAS-Chia-SFF-2026-Keynote-Foundation-to-Scale]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/blockchain-settlement",
+          "topic/agentic-ai"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/NYFed-LSE-Interoperability-Blockchain-Systems-Future-Payments.md",
+        "link": "[[NYFed-LSE-Interoperability-Blockchain-Systems-Future-Payments]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Law-Regulation/Treasury-FR-2026-16796-GENIUS-Act-Issuance-Offer-Sale-Proposal.md",
+        "link": "[[Treasury-FR-2026-16796-GENIUS-Act-Issuance-Offer-Sale-Proposal]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law/digital-assets"
+        ]
+      }
+    ]
+  },
+  "unmapped": [],
+  "map": {
+    "configured": {
+      "topic/finance": "MOC - Finance",
+      "topic/finance/stablecoins": "MOC - Stablecoins",
+      "topic/finance/cbdc": "MOC - CBDC",
+      "topic/finance/monetary-hierarchy": "MOC - Monetary-Hierarchy",
+      "topic/finance/seigniorage-reserves": "MOC - Seigniorage-and-Reserves",
+      "topic/law": "MOC - Law",
+      "topic/law/property-rights": "MOC - Property-Rights",
+      "topic/law/digital-assets": "MOC - Private-Law-Convergence",
+      "topic/blockchain-settlement": "MOC - Blockchain-Settlement",
+      "topic/agentic-ai": "MOC - Agentic-AI",
+      "topic/carbon-credits": "MOC - Carbon-Credits",
+      "topic/real-estate": "MOC - Real-Estate"
+    },
+    "derived_from_moc_frontmatter": {},
+    "ambiguous": []
+  }
+}

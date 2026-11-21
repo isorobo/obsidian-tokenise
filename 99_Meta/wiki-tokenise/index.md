@@ -1,7 +1,7 @@
 ---
 title: wiki-tokenise Status Index
 type: metadata
-date: 2026-11-15
+date: 2026-11-22
 tags:
   - metadata
   - monitor-status
@@ -17,33 +17,33 @@ Auto-maintained by `/wiki-tokenise status`. Do not edit by hand.
 
 | channel | status | total_sources | new_since_last_run | rounds_without_yield | last_run_at |
 |---|---|---|---|---|---|
-| ledger-insights | active | 106 | 8 | 0 | 2026-11-15 |
-| arxiv-q-fin-rwa | active | 61 | 1 | 0 | 2026-11-15 |
+| ledger-insights | active | 114 | 8 | 0 | 2026-11-22 |
+| arxiv-q-fin-rwa | active | 67 | 6 | 0 | 2026-11-22 |
+| hkma-press | active | 24 | 2 | 0 | 2026-11-22 |
 | imf-fintech-notes | active | 23 | 3 | 0 | 2026-11-15 |
-| hkma-press | active | 22 | 1 | 0 | 2026-11-15 |
-| esma-news | active | 19 | 1 | 0 | 2026-11-15 |
-| mas-news | active | 16 | 0 | 3 | 2026-11-15 |
+| esma-news | active | 19 | 0 | 1 | 2026-11-22 |
+| mas-news | active | 18 | 2 | 0 | 2026-11-22 |
+| occ-fedreg-genius | active | 16 | 2 | 0 | 2026-11-22 |
 | unidroit-news | active | 16 | 0 | 1 | 2026-11-15 |
-| bis-working-papers | active | 14 | 0 | 3 | 2026-11-15 |
+| bis-working-papers | active | 14 | 0 | 4 | 2026-11-22 |
 | fed-staff-papers | active | 14 | 0 | 2 | 2026-11-15 |
-| occ-fedreg-genius | active | 14 | 2 | 1 | 2026-11-15 |
-| nyfed-liberty-street | active | 12 | 3 | 1 | 2026-11-15 |
+| nyfed-liberty-street | active | 13 | 1 | 0 | 2026-11-22 |
+| ecb-publications | active | 11 | 1 | 0 | 2026-11-22 |
 | fsb-publications | active | 11 | 2 | 0 | 2026-11-15 |
-| ecb-publications | active | 10 | 1 | 0 | 2026-11-15 |
 | boe-publications | active | 6 | 3 | 0 | 2026-11-15 |
 | verra-policy | active | 6 | 0 | 3 | 2026-11-15 |
 | iosco-publications | active | 5 | 0 | 12 | 2026-11-15 |
 | bcb-brazil | active | 4 | 2 | 1 | 2026-11-15 |
 | ust-refunding-tbac | active | 4 | 1 | 0 | 2026-11-15 |
 
-**Totals:** 18 active channels, 363 sources tracked, 28 added in the 15 November run.
+**Totals:** 18 active channels, 385 sources tracked, 22 added in the 22 November run.
 
 ## Last run
 
-Latest run date: 15 November 2026 (18 of 18 active channels last ran on that date).
+Latest run date: 22 November 2026 (9 of 18 active channels last ran on that date).
 
-- 28 new sources written (Central-Banks 12, Industry-Press 8, International-Agencies 5, Law-Regulation 2, Academia 1).
-- Dry channels (6): bis-working-papers, fed-staff-papers, iosco-publications, mas-news, unidroit-news, verra-policy.
+- 22 new sources written (Industry-Press 8, Academia 6, Central-Banks 6, Law-Regulation 2).
+- Dry channels (2): bis-working-papers, esma-news.
 
 ## Monitor flags for the orchestrator
 
@@ -56,4 +56,4 @@ Latest run date: 15 November 2026 (18 of 18 active channels last ran on that dat
 
 ## Next scheduled run
 
-Sunday 22 November 2026 via launchd (`com.lundons.wiki-weekly`).
+Sunday 29 November 2026 via launchd (`com.lundons.wiki-weekly`).

@@ -1,0 +1,245 @@
+{
+  "vault": "/Users/bernie/obsidian/wiki-tokenise",
+  "generated_by": "wiki_tool.py tk-plan",
+  "generated_at": "2026-11-28T17:09:09Z",
+  "scan": "/Users/bernie/obsidian/wiki-tokenise/99_Meta/wiki-tokenise/wiki-scan-2026-11-29.json",
+  "changes": [
+    {
+      "path": "10_Sources/Academia/arXiv-2608-25600-Defending-Peg-Anomaly-Detection-DeFi-Stablecoins.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/blockchain-settlement"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "f3db954c1c3e194d48577adcf46880cf1cde502cd26549625180ea6a9431c919",
+      "wiki_indexed": "2026-11-28T17:09:09Z"
+    },
+    {
+      "path": "10_Sources/Academia/arXiv-2608-30225-Redefining-Stablecoins-Nominal-Real-Value-Maximum-Likelihood.md",
+      "topic": [
+        "topic/finance/stablecoins"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "5ec08142abfa4eb273ed4bf68e8ef8c5258f2d417947fd2d8be562e268a6f4ca",
+      "wiki_indexed": "2026-11-28T17:09:09Z"
+    },
+    {
+      "path": "10_Sources/Academia/arXiv-2611-24659-ChainIT-Transaction-Truth-Stablecoin-Control-Plane.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/blockchain-settlement"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "95113aa890a32dbcb31ef54b3334f33dce1c9fdf5a9db99d97812cbcdb0412f7",
+      "wiki_indexed": "2026-11-28T17:09:09Z"
+    },
+    {
+      "path": "10_Sources/Academia/arXiv-2611-30982-Algorithmic-Stablecoin-Predictive-PID-Controller.md",
+      "topic": [
+        "topic/finance/stablecoins"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "502d79ea9e56beb119a68977102809a4eb75cef9aff3ffdeaa4621210ef6b0b3",
+      "wiki_indexed": "2026-11-28T17:09:09Z"
+    },
+    {
+      "path": "10_Sources/Central-Banks/ECB-Interview-2026-Vujcic-Kurier-Digital-Euro.md",
+      "topic": [
+        "topic/finance/cbdc"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "bb31ab73badacdee6961379fb97f64b7ca513632db7d9ab96646eb2b700f009e",
+      "wiki_indexed": "2026-11-28T17:09:09Z"
+    },
+    {
+      "path": "10_Sources/Central-Banks/ECB-PR-2026-DLT-Assets-Eligible-Eurosystem-Collateral.md",
+      "topic": [
+        "topic/finance/market-infrastructure",
+        "topic/blockchain-settlement"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "35f6ac8a51cc1c263bfe87f0c088ee15e7dd88a6700c37bae40d8591d3ca76c9",
+      "wiki_indexed": "2026-11-28T17:09:09Z"
+    },
+    {
+      "path": "10_Sources/Central-Banks/HKMA-Launch-CMU-Digital-Asset-Platform-2026.md",
+      "topic": [
+        "topic/finance/market-infrastructure",
+        "topic/finance/cbdc",
+        "topic/blockchain-settlement"
+      ],
+      "subject": [
+        "subject/hkma"
+      ],
+      "wiki_role": "wiki",
+      "wiki_hash": "6f9cfc5dce55a6b660d1cf59f1b973026a9a890bacf66ac4bdc16f8bb2b4e860",
+      "wiki_indexed": "2026-11-28T17:09:09Z"
+    },
+    {
+      "path": "10_Sources/Central-Banks/MAS-Guide-Tokenisation-Bank-Deposits-2026.md",
+      "topic": [
+        "topic/finance/tokenised-deposits",
+        "topic/tokenisation"
+      ],
+      "subject": [
+        "subject/mas"
+      ],
+      "wiki_role": "wiki",
+      "wiki_hash": "5d12cf9f2bb243213cd454bed8fc671aa75bd128cc9ce361421cc7bdb137ace3",
+      "wiki_indexed": "2026-11-28T17:09:09Z"
+    },
+    {
+      "path": "10_Sources/Central-Banks/MAS-Tokenised-MAS-Bills-SG-Test-Network-Wholesale-CBDC-2026.md",
+      "topic": [
+        "topic/finance/cbdc",
+        "topic/blockchain-settlement"
+      ],
+      "subject": [
+        "subject/mas"
+      ],
+      "wiki_role": "wiki",
+      "wiki_hash": "d3a6b180015b1ebec3470def467357b7f36e0751843be819cd4bf6df9de0f387",
+      "wiki_indexed": "2026-11-28T17:09:09Z"
+    },
+    {
+      "path": "10_Sources/Industry-Press/Ledger-Insights-BlackRock-HKD-Tokenized-MMF-Ant-StanChart.md",
+      "topic": [
+        "topic/finance/market-infrastructure",
+        "topic/tokenisation"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "1261d1a972b9cdefdc55bd2fbdbd299f11ad193c542785858fde898a54ce77a9",
+      "wiki_indexed": "2026-11-28T17:09:09Z"
+    },
+    {
+      "path": "10_Sources/Industry-Press/Ledger-Insights-Brazil-B3-Open-BRL-Bank-Stablecoin.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/finance/market-infrastructure"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "693ea4ecc9582f7f3ffbf74b14a1312fe1eaaf9d541d5cbe395add9a90814cbd",
+      "wiki_indexed": "2026-11-28T17:09:09Z"
+    },
+    {
+      "path": "10_Sources/Industry-Press/Ledger-Insights-EBA-DeFi-Risks-Investors-MiCA-Stablecoins.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/blockchain-settlement"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "2bfb727c660d1a923b871421e3fd34808215a45f8396f256f5b964765c46aeab",
+      "wiki_indexed": "2026-11-28T17:09:09Z"
+    },
+    {
+      "path": "10_Sources/Industry-Press/Ledger-Insights-ECB-Presidential-Pick-Digital-Euro-Holding-Limits.md",
+      "topic": [
+        "topic/finance/cbdc",
+        "topic/finance/tokenised-deposits"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "0d4abccabd388a10dec5c3fade1116394b213e536840709dc1f8084173425f16",
+      "wiki_indexed": "2026-11-28T17:09:09Z"
+    },
+    {
+      "path": "10_Sources/Industry-Press/Ledger-Insights-Finteum-DLT-FX-Swaps-Circle-Investment.md",
+      "topic": [
+        "topic/blockchain-settlement",
+        "topic/finance/stablecoins"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "a941893b1a44afc7bdda901919f2f5bf31a0dcf81e5a6f00e6790597dcdd4dca",
+      "wiki_indexed": "2026-11-28T17:09:09Z"
+    },
+    {
+      "path": "10_Sources/Industry-Press/Ledger-Insights-Korea-Draft-Digital-Asset-Legislation-Bank-Controlled-Stablecoin-Issuers.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/law"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "bfd6c027906d11cc54fb6988a219b623b29cf673e1e01069d7f50562698a46d6",
+      "wiki_indexed": "2026-11-28T17:09:09Z"
+    },
+    {
+      "path": "10_Sources/Industry-Press/Ledger-Insights-SBI-SMBC-Solana-Joint-Venture-Stablecoin-Tokenization.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/blockchain-settlement"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "d3e1f51dc5f7fcf398243d24e2c354a49f79cf91eaadf1ea87b739558252ae8c",
+      "wiki_indexed": "2026-11-28T17:09:09Z"
+    },
+    {
+      "path": "10_Sources/Industry-Press/Ledger-Insights-SNB-UBS-SIX-Swiss-Financial-Ledger-Helvetia.md",
+      "topic": [
+        "topic/finance/cbdc",
+        "topic/blockchain-settlement"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "8009924b7df080fe2b35e34942867e45d0e09dc89d17e4e1acd48073128dd401",
+      "wiki_indexed": "2026-11-28T17:09:09Z"
+    },
+    {
+      "path": "10_Sources/International-Agencies/UNIDROIT-COP31-Antalya-VCC-Principles-2026.md",
+      "topic": [
+        "topic/carbon-credits",
+        "topic/law/property-rights"
+      ],
+      "subject": [
+        "subject/unidroit"
+      ],
+      "wiki_role": "wiki",
+      "wiki_hash": "eae9c505301099088e0a529e1e4c09752f536cb5f2352bbe427af7deed0f5e38",
+      "wiki_indexed": "2026-11-28T17:09:09Z"
+    },
+    {
+      "path": "10_Sources/Law-Regulation/OCC-FR-2026-04089-GENIUS-Act-Issuance-Proposed-Rule-Federal-Register.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/law/digital-assets"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "8ef47b11133dd5785225c9e941360ff130f7d01aa4af0b74716687b27f12347e",
+      "wiki_indexed": "2026-11-28T17:09:09Z"
+    },
+    {
+      "path": "10_Sources/Law-Regulation/Treasury-FR-2025-18226-GENIUS-Act-Implementation-ANPRM.md",
+      "topic": [
+        "topic/finance/stablecoins",
+        "topic/law/digital-assets"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "98d4a5bd89e14451a8b7e4fac40e2ee3dfb3886a85253b9360a1bc9b0d0bc508",
+      "wiki_indexed": "2026-11-28T17:09:09Z"
+    },
+    {
+      "path": "30_Areas/Synthesis — Stablecoin Sources 2026.md",
+      "topic": [
+        "topic/finance/stablecoins"
+      ],
+      "subject": [],
+      "wiki_role": "wiki",
+      "wiki_hash": "8491cde8981fc10e5416b5f3c642473972b46ff7eda4b01e271cb08849a61e6a",
+      "wiki_indexed": "2026-11-28T17:09:09Z"
+    }
+  ],
+  "off_vocabulary": []
+}

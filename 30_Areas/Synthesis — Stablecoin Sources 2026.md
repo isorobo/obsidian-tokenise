@@ -13,6 +13,8 @@ topic:
 - topic/finance/stablecoins
 scope: 10_Sources notes mentioning 'stablecoin' with year or date_published in 2026
 source_count: 185
+wiki_indexed: '2026-11-28T17:09:14Z'
+wiki_hash: 8491cde8981fc10e5416b5f3c642473972b46ff7eda4b01e271cb08849a61e6a
 ---
 
 # Stablecoin Sources 2026 — Index and Narrative

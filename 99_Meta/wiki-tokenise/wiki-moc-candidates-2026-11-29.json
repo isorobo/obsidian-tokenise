@@ -1,0 +1,340 @@
+{
+  "mode": "suggest",
+  "moc_dir": "50_MOCs",
+  "writes": "none (hand-curated MOCs are user-owned)",
+  "considered": 21,
+  "already_linked": 0,
+  "candidates": 37,
+  "groups": {
+    "MOC - Blockchain-Settlement": [
+      {
+        "path": "10_Sources/Academia/arXiv-2608-25600-Defending-Peg-Anomaly-Detection-DeFi-Stablecoins.md",
+        "link": "[[arXiv-2608-25600-Defending-Peg-Anomaly-Detection-DeFi-Stablecoins]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Academia/arXiv-2611-24659-ChainIT-Transaction-Truth-Stablecoin-Control-Plane.md",
+        "link": "[[arXiv-2611-24659-ChainIT-Transaction-Truth-Stablecoin-Control-Plane]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/ECB-PR-2026-DLT-Assets-Eligible-Eurosystem-Collateral.md",
+        "link": "[[ECB-PR-2026-DLT-Assets-Eligible-Eurosystem-Collateral]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/HKMA-Launch-CMU-Digital-Asset-Platform-2026.md",
+        "link": "[[HKMA-Launch-CMU-Digital-Asset-Platform-2026]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/finance/cbdc",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-EBA-DeFi-Risks-Investors-MiCA-Stablecoins.md",
+        "link": "[[Ledger-Insights-EBA-DeFi-Risks-Investors-MiCA-Stablecoins]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-Finteum-DLT-FX-Swaps-Circle-Investment.md",
+        "link": "[[Ledger-Insights-Finteum-DLT-FX-Swaps-Circle-Investment]]",
+        "topics": [
+          "topic/blockchain-settlement",
+          "topic/finance/stablecoins"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-SBI-SMBC-Solana-Joint-Venture-Stablecoin-Tokenization.md",
+        "link": "[[Ledger-Insights-SBI-SMBC-Solana-Joint-Venture-Stablecoin-Tokenization]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-SNB-UBS-SIX-Swiss-Financial-Ledger-Helvetia.md",
+        "link": "[[Ledger-Insights-SNB-UBS-SIX-Swiss-Financial-Ledger-Helvetia]]",
+        "topics": [
+          "topic/finance/cbdc",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/MAS-Tokenised-MAS-Bills-SG-Test-Network-Wholesale-CBDC-2026.md",
+        "link": "[[MAS-Tokenised-MAS-Bills-SG-Test-Network-Wholesale-CBDC-2026]]",
+        "topics": [
+          "topic/finance/cbdc",
+          "topic/blockchain-settlement"
+        ]
+      }
+    ],
+    "MOC - CBDC": [
+      {
+        "path": "10_Sources/Central-Banks/ECB-Interview-2026-Vujcic-Kurier-Digital-Euro.md",
+        "link": "[[ECB-Interview-2026-Vujcic-Kurier-Digital-Euro]]",
+        "topics": [
+          "topic/finance/cbdc"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/HKMA-Launch-CMU-Digital-Asset-Platform-2026.md",
+        "link": "[[HKMA-Launch-CMU-Digital-Asset-Platform-2026]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/finance/cbdc",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-ECB-Presidential-Pick-Digital-Euro-Holding-Limits.md",
+        "link": "[[Ledger-Insights-ECB-Presidential-Pick-Digital-Euro-Holding-Limits]]",
+        "topics": [
+          "topic/finance/cbdc",
+          "topic/finance/tokenised-deposits"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-SNB-UBS-SIX-Swiss-Financial-Ledger-Helvetia.md",
+        "link": "[[Ledger-Insights-SNB-UBS-SIX-Swiss-Financial-Ledger-Helvetia]]",
+        "topics": [
+          "topic/finance/cbdc",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/MAS-Tokenised-MAS-Bills-SG-Test-Network-Wholesale-CBDC-2026.md",
+        "link": "[[MAS-Tokenised-MAS-Bills-SG-Test-Network-Wholesale-CBDC-2026]]",
+        "topics": [
+          "topic/finance/cbdc",
+          "topic/blockchain-settlement"
+        ]
+      }
+    ],
+    "MOC - Carbon-Credits": [
+      {
+        "path": "10_Sources/International-Agencies/UNIDROIT-COP31-Antalya-VCC-Principles-2026.md",
+        "link": "[[UNIDROIT-COP31-Antalya-VCC-Principles-2026]]",
+        "topics": [
+          "topic/carbon-credits",
+          "topic/law/property-rights"
+        ]
+      }
+    ],
+    "MOC - Finance": [
+      {
+        "path": "10_Sources/Central-Banks/ECB-PR-2026-DLT-Assets-Eligible-Eurosystem-Collateral.md",
+        "link": "[[ECB-PR-2026-DLT-Assets-Eligible-Eurosystem-Collateral]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/HKMA-Launch-CMU-Digital-Asset-Platform-2026.md",
+        "link": "[[HKMA-Launch-CMU-Digital-Asset-Platform-2026]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/finance/cbdc",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-BlackRock-HKD-Tokenized-MMF-Ant-StanChart.md",
+        "link": "[[Ledger-Insights-BlackRock-HKD-Tokenized-MMF-Ant-StanChart]]",
+        "topics": [
+          "topic/finance/market-infrastructure",
+          "topic/tokenisation"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-Brazil-B3-Open-BRL-Bank-Stablecoin.md",
+        "link": "[[Ledger-Insights-Brazil-B3-Open-BRL-Bank-Stablecoin]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/finance/market-infrastructure"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-ECB-Presidential-Pick-Digital-Euro-Holding-Limits.md",
+        "link": "[[Ledger-Insights-ECB-Presidential-Pick-Digital-Euro-Holding-Limits]]",
+        "topics": [
+          "topic/finance/cbdc",
+          "topic/finance/tokenised-deposits"
+        ]
+      },
+      {
+        "path": "10_Sources/Central-Banks/MAS-Guide-Tokenisation-Bank-Deposits-2026.md",
+        "link": "[[MAS-Guide-Tokenisation-Bank-Deposits-2026]]",
+        "topics": [
+          "topic/finance/tokenised-deposits",
+          "topic/tokenisation"
+        ]
+      }
+    ],
+    "MOC - Law": [
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-Korea-Draft-Digital-Asset-Legislation-Bank-Controlled-Stablecoin-Issuers.md",
+        "link": "[[Ledger-Insights-Korea-Draft-Digital-Asset-Legislation-Bank-Controlled-Stablecoin-Issuers]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law"
+        ]
+      }
+    ],
+    "MOC - Private-Law-Convergence": [
+      {
+        "path": "10_Sources/Law-Regulation/OCC-FR-2026-04089-GENIUS-Act-Issuance-Proposed-Rule-Federal-Register.md",
+        "link": "[[OCC-FR-2026-04089-GENIUS-Act-Issuance-Proposed-Rule-Federal-Register]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law/digital-assets"
+        ]
+      },
+      {
+        "path": "10_Sources/Law-Regulation/Treasury-FR-2025-18226-GENIUS-Act-Implementation-ANPRM.md",
+        "link": "[[Treasury-FR-2025-18226-GENIUS-Act-Implementation-ANPRM]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law/digital-assets"
+        ]
+      }
+    ],
+    "MOC - Property-Rights": [
+      {
+        "path": "10_Sources/International-Agencies/UNIDROIT-COP31-Antalya-VCC-Principles-2026.md",
+        "link": "[[UNIDROIT-COP31-Antalya-VCC-Principles-2026]]",
+        "topics": [
+          "topic/carbon-credits",
+          "topic/law/property-rights"
+        ]
+      }
+    ],
+    "MOC - Stablecoins": [
+      {
+        "path": "10_Sources/Academia/arXiv-2608-25600-Defending-Peg-Anomaly-Detection-DeFi-Stablecoins.md",
+        "link": "[[arXiv-2608-25600-Defending-Peg-Anomaly-Detection-DeFi-Stablecoins]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Academia/arXiv-2608-30225-Redefining-Stablecoins-Nominal-Real-Value-Maximum-Likelihood.md",
+        "link": "[[arXiv-2608-30225-Redefining-Stablecoins-Nominal-Real-Value-Maximum-Likelihood]]",
+        "topics": [
+          "topic/finance/stablecoins"
+        ]
+      },
+      {
+        "path": "10_Sources/Academia/arXiv-2611-24659-ChainIT-Transaction-Truth-Stablecoin-Control-Plane.md",
+        "link": "[[arXiv-2611-24659-ChainIT-Transaction-Truth-Stablecoin-Control-Plane]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Academia/arXiv-2611-30982-Algorithmic-Stablecoin-Predictive-PID-Controller.md",
+        "link": "[[arXiv-2611-30982-Algorithmic-Stablecoin-Predictive-PID-Controller]]",
+        "topics": [
+          "topic/finance/stablecoins"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-Brazil-B3-Open-BRL-Bank-Stablecoin.md",
+        "link": "[[Ledger-Insights-Brazil-B3-Open-BRL-Bank-Stablecoin]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/finance/market-infrastructure"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-EBA-DeFi-Risks-Investors-MiCA-Stablecoins.md",
+        "link": "[[Ledger-Insights-EBA-DeFi-Risks-Investors-MiCA-Stablecoins]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-Finteum-DLT-FX-Swaps-Circle-Investment.md",
+        "link": "[[Ledger-Insights-Finteum-DLT-FX-Swaps-Circle-Investment]]",
+        "topics": [
+          "topic/blockchain-settlement",
+          "topic/finance/stablecoins"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-Korea-Draft-Digital-Asset-Legislation-Bank-Controlled-Stablecoin-Issuers.md",
+        "link": "[[Ledger-Insights-Korea-Draft-Digital-Asset-Legislation-Bank-Controlled-Stablecoin-Issuers]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law"
+        ]
+      },
+      {
+        "path": "10_Sources/Industry-Press/Ledger-Insights-SBI-SMBC-Solana-Joint-Venture-Stablecoin-Tokenization.md",
+        "link": "[[Ledger-Insights-SBI-SMBC-Solana-Joint-Venture-Stablecoin-Tokenization]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/blockchain-settlement"
+        ]
+      },
+      {
+        "path": "10_Sources/Law-Regulation/OCC-FR-2026-04089-GENIUS-Act-Issuance-Proposed-Rule-Federal-Register.md",
+        "link": "[[OCC-FR-2026-04089-GENIUS-Act-Issuance-Proposed-Rule-Federal-Register]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law/digital-assets"
+        ]
+      },
+      {
+        "path": "30_Areas/Synthesis — Stablecoin Sources 2026.md",
+        "link": "[[Synthesis — Stablecoin Sources 2026]]",
+        "topics": [
+          "topic/finance/stablecoins"
+        ]
+      },
+      {
+        "path": "10_Sources/Law-Regulation/Treasury-FR-2025-18226-GENIUS-Act-Implementation-ANPRM.md",
+        "link": "[[Treasury-FR-2025-18226-GENIUS-Act-Implementation-ANPRM]]",
+        "topics": [
+          "topic/finance/stablecoins",
+          "topic/law/digital-assets"
+        ]
+      }
+    ]
+  },
+  "unmapped": [],
+  "map": {
+    "configured": {
+      "topic/finance": "MOC - Finance",
+      "topic/finance/stablecoins": "MOC - Stablecoins",
+      "topic/finance/cbdc": "MOC - CBDC",
+      "topic/finance/monetary-hierarchy": "MOC - Monetary-Hierarchy",
+      "topic/finance/seigniorage-reserves": "MOC - Seigniorage-and-Reserves",
+      "topic/law": "MOC - Law",
+      "topic/law/property-rights": "MOC - Property-Rights",
+      "topic/law/digital-assets": "MOC - Private-Law-Convergence",
+      "topic/blockchain-settlement": "MOC - Blockchain-Settlement",
+      "topic/agentic-ai": "MOC - Agentic-AI",
+      "topic/carbon-credits": "MOC - Carbon-Credits",
+      "topic/real-estate": "MOC - Real-Estate"
+    },
+    "derived_from_moc_frontmatter": {},
+    "ambiguous": []
+  }
+}
